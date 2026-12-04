@@ -1,413 +1,637 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>VsCode | 修改首页启动页 Logo | Birdy の 小窝</title><meta name="author" content="Birdy"><meta name="copyright" content="Birdy"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo">
-<meta property="og:type" content="article">
-<meta property="og:title" content="VsCode | 修改首页启动页 Logo">
-<meta property="og:url" content="https://zhangbird050801.github.io/post/184dbe6a.html">
-<meta property="og:site_name" content="Birdy の 小窝">
-<meta property="og:description" content="修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png">
-<meta property="article:published_time" content="2024-05-03T13:11:45.000Z">
-<meta property="article:modified_time" content="2026-06-06T03:09:11.372Z">
-<meta property="article:author" content="Birdy">
-<meta property="article:tag" content="教程">
-<meta property="article:tag" content="VsCode">
-<meta property="article:tag" content="Logo">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png"><link rel="shortcut icon" href="/img/bitbug_favicon.ico"><link rel="canonical" href="https://zhangbird050801.github.io/post/184dbe6a.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css?v=4.12.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.32/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"找不到您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
-  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
-  noticeOutdate: undefined,
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
-  copy: {
-    success: '复制成功',
-    error: '复制错误',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'fancybox',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.11.0/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyload: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: false,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: 'VsCode | 修改首页启动页 Logo',
-  isPost: true,
-  isHome: false,
-  isHighlightShrink: false,
-  isToc: true,
-  postUpdate: '2026-06-06 11:09:11'
-}</script><script>(win=>{
-      win.saveToLocal = {
-        set: (key, value, ttl) => {
-          if (ttl === 0) return
-          const now = Date.now()
-          const expiry = now + ttl * 86400000
-          const item = {
-            value,
-            expiry
-          }
-          localStorage.setItem(key, JSON.stringify(item))
-        },
-      
-        get: key => {
-          const itemStr = localStorage.getItem(key)
-      
-          if (!itemStr) {
-            return undefined
-          }
-          const item = JSON.parse(itemStr)
-          const now = Date.now()
-      
-          if (now > item.expiry) {
-            localStorage.removeItem(key)
-            return undefined
-          }
-          return item.value
-        }
-      }
-    
-      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
-        const script = document.createElement('script')
-        script.src = url
-        script.async = true
-        script.onerror = reject
-        script.onload = script.onreadystatechange = function() {
-          const loadState = this.readyState
-          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
-          script.onload = script.onreadystatechange = null
-          resolve()
-        }
-
-        Object.keys(attr).forEach(key => {
-          script.setAttribute(key, attr[key])
-        })
-
-        document.head.appendChild(script)
-      })
-    
-      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
-        const link = document.createElement('link')
-        link.rel = 'stylesheet'
-        link.href = url
-        if (id) link.id = id
-        link.onerror = reject
-        link.onload = link.onreadystatechange = function() {
-          const loadState = this.readyState
-          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
-          link.onload = link.onreadystatechange = null
-          resolve()
-        }
-        document.head.appendChild(link)
-      })
-    
-      win.activateDarkMode = () => {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      win.activateLightMode = () => {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        }
-      }
-      const t = saveToLocal.get('theme')
-    
-        if (t === 'dark') activateDarkMode()
-        else if (t === 'light') activateLightMode()
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        if (asideStatus === 'hide') {
-          document.documentElement.classList.add('hide-aside')
-        } else {
-          document.documentElement.classList.remove('hide-aside')
-        }
-      }
-    
-      const detectApple = () => {
-        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
-          document.documentElement.classList.add('apple')
-        }
-      }
-      detectApple()
-    })(window)</script><link rel="stylesheet" href="/css/font.css"><link rel="stylesheet" href="/css/size.css"><link rel="stylesheet" href="/css/cursor.css"><link rel="stylesheet" href="/css/icon.css"><link rel="stylesheet" href="/css/nav.css"><link rel="stylesheet" href="/css/modify.css"><link rel="stylesheet" href="/css/color.css"><link rel="stylesheet" href="/css/own.css"><link rel="stylesheet" href="/css/essay_color.css"><link rel="stylesheet" href="/css/essay_page.css"><link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://cdn1.tianli0.top/npm/hexo-butterfly-footer-marcus/lib/footer.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1"></head><body><div id="loading-box"><img class="load-image" src="/img/nyancat.gif" alt="loadcat" style="width: 450px; height: 450px;"></div><script>(()=>{
-  const $loadingBox = document.getElementById('loading-box')
-  const $body = document.body
-  const preloader = {
-    endLoading: () => {
-      $body.style.overflow = ''
-      $loadingBox.classList.add('loaded')
-    },
-    initLoading: () => {
-      $body.style.overflow = 'hidden'
-      $loadingBox.classList.remove('loaded')
+<!DOCTYPE html><html data-astro-transition-scope="astro-yztbsuuz-3" lang="zh-CN"> <head><meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> <link rel="icon" type="image/svg+xml" href="/favicon.ico"> <meta name="generator" content="Astro v7.1.3"> <link rel="preload" as="image" type="image/avif" media="not all and (max-width: 440px) and (max-aspect-ratio: 8/15)" imagesrcset="/_astro/site_header_1920.CehYq5rb_XKdbb.avif 400w, /_astro/site_header_1920.CehYq5rb_OFrgK.avif 800w, /_astro/site_header_1920.CehYq5rb_1yiU4H.avif 1200w, /_astro/site_header_1920.CehYq5rb_Z210vFN.avif 1600w" imagesizes="100vw" fetchpriority="high"> <link rel="preload" as="image" type="image/avif" media="(max-width: 440px) and (max-aspect-ratio: 8/15)" href="/_astro/site_header_1920.CehYq5rb_Z1CDerY.avif" imagesrcset="/_astro/site_header_1920.CehYq5rb_Z1CDerY.avif 1x, /_astro/site_header_1920.CehYq5rb_Z1sdi9w.avif 2x, /_astro/site_header_1920.CehYq5rb_Z2bRfwl.avif 3x" fetchpriority="high">  <meta name="koharu-font" content="/fonts/ChillRoundFRegular/result.css" data-rounded-font><meta name="koharu-font" content="/fonts/ChillRoundFBold/result.css" data-rounded-font> <noscript><link rel="stylesheet" href="/fonts/ChillRoundFRegular/result.css"><link rel="stylesheet" href="/fonts/ChillRoundFBold/result.css"></noscript> <script>
+  (function () {
+    if (window.__koharuRoundedFonts) {
+      window.__koharuRoundedFonts();
+      return;
     }
-  }
+    const cached = new Map();
+    // href → its registered FontFaces, so a refreshed stylesheet can replace them in place.
+    const registered = new Map();
+    const refreshed = new Set();
+    // A copy of each stylesheet lets repeat visits register the faces before the first paint; the font
+    // files themselves come from the HTTP cache. FontFaceSet entries also survive head swaps on navigation.
+    const storeKey = href => `koharu-rounded-font:${href}`;
+    // v7.7.3 kept a list of warm stylesheets under this key; the stored copies replace it.
+    try {
+      localStorage.removeItem('koharu-rounded-fonts');
+    } catch {}
+    const readStored = href => {
+      try {
+        return localStorage.getItem(storeKey(href));
+      } catch {
+        return null;
+      }
+    };
+    const store = (href, text) => {
+      try {
+        localStorage.setItem(storeKey(href), text);
+      } catch {}
+    };
+    const forget = href => {
+      try {
+        localStorage.removeItem(storeKey(href));
+      } catch {}
+    };
+    const fallback = markers => markers.forEach(marker => {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = marker.content;
+      link.dataset.roundedFont = '';
+      marker.replaceWith(link);
+    });
+    const idle = () => new Promise(resolve => window.requestIdleCallback
+      ? requestIdleCallback(resolve, { timeout: 200 })
+      : requestAnimationFrame(() => requestAnimationFrame(resolve)));
 
-  preloader.initLoading()
+    async function afterFirstContent() {
+      if (performance.getEntriesByName('first-contentful-paint').length) return;
+      if (window.top === window && window.PerformanceObserver && PerformanceObserver.supportedEntryTypes?.includes('paint')) {
+        await new Promise(resolve => {
+          const observer = new PerformanceObserver(list => {
+            if (!list.getEntries().some(entry => entry.name === 'first-contentful-paint')) return;
+            observer.disconnect();
+            resolve();
+          });
+          observer.observe({ type: 'paint', buffered: true });
+        });
+        return;
+      }
+      await new Promise(resolve => {
+        const afterFrame = () => requestAnimationFrame(() => requestAnimationFrame(resolve));
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', afterFrame, { once: true });
+        else afterFrame();
+      });
+    }
 
-  // 设置超时时间，单位为毫秒
-  const timeoutDuration = 5000; // 这里设置为 5 秒，你可以根据需要调整
+    function readText(href) {
+      if (!cached.has(href)) {
+        const request = fetch(href).then(response => {
+          if (!response.ok) throw new Error(`Font stylesheet: ${response.status}`);
+          return response.text();
+        }).catch(error => {
+          cached.delete(href);
+          throw error;
+        });
+        cached.set(href, request);
+      }
+      return cached.get(href);
+    }
 
-  // 定义超时后自动触发加载成功的函数
-  const timeoutEndLoading = () => {
-    preloader.endLoading();
-    // 在此处你可能想执行其他操作，比如显示一些提示信息
-    console.log("Loading timeout reached, proceeding as if loaded.");
-  };
+    function parseFaces(href, text) {
+      const sheet = new CSSStyleSheet();
+      sheet.replaceSync(text);
+      // replaceSync accepts any text; an empty result means the copy is not a font stylesheet.
+      if (sheet.cssRules.length === 0) throw new Error('Font stylesheet has no rules');
+      return [...sheet.cssRules].map(rule => {
+        if (!(rule instanceof CSSFontFaceRule)) throw new Error('Expected a font-face stylesheet');
+        const style = rule.style;
+        const family = style.getPropertyValue('font-family').trim().replace(/^(["'])(.*)\1$/, (_, _quote, name) => name);
+        const source = style.getPropertyValue('src').replace(/url\((["']?)(.*?)\1\)/g, (_, _quote, asset) => `url(${JSON.stringify(new URL(asset, href).href)})`);
+        return new FontFace(family, source, {
+          style: style.getPropertyValue('font-style') || 'normal',
+          weight: style.getPropertyValue('font-weight') || 'normal',
+          stretch: style.getPropertyValue('font-stretch') || 'normal',
+          display: style.getPropertyValue('font-display') || 'auto',
+          unicodeRange: style.getPropertyValue('unicode-range') || 'U+0-10FFFF',
+        });
+      });
+    }
 
-  // 在超时时间后自动触发加载成功的事件
-  const timeout = setTimeout(timeoutEndLoading, timeoutDuration);
+    function register(links, hrefs, groups) {
+      links.forEach((link, index) => {
+        if (!registered.has(hrefs[index])) {
+          groups[index].forEach(face => document.fonts.add(face));
+          registered.set(hrefs[index], groups[index]);
+        }
+        link.dataset.fontReady = 'true';
+      });
+    }
 
-  // 监听页面加载完成事件
-  window.addEventListener('load',() => {
-    // 清除超时计时器
-    clearTimeout(timeout);
-    // 加载完成时触发加载成功的事件
-    preloader.endLoading();
-  });
-
-  // 如果不使用 pjax，则监听 pjax 事件进行加载状态的切换
-  if (true) {
-    document.addEventListener('pjax:send', () => { preloader.initLoading() });
-    document.addEventListener('pjax:complete', () => { preloader.endLoading() });
-  }
-})()</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2.jpg" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">33</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">46</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">19</div></a></div><hr class="custom-hr"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间线</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/papers/"><i class="fa-fw fas fa-scroll"></i><span> 论文</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> 休闲</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/essay/"><i class="fa-fw fas fa-box-open"></i><span> 说说</span></a></li><li><a class="site-page child" href="/books/"><i class="fa-fw fas fa-book"></i><span> 藏书阁</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/gallery/"><i class="fa-fw fas fa-photo-video"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg fixed" id="page-header" style="background-image: url('https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png')"><nav id="nav"><span id="blog-info"><a href="/" title="Birdy の 小窝"><img class="site-icon" src="/img/bitbug_favicon.ico"><span class="site-name">Birdy の 小窝</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间线</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/papers/"><i class="fa-fw fas fa-scroll"></i><span> 论文</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> 休闲</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/essay/"><i class="fa-fw fas fa-box-open"></i><span> 说说</span></a></li><li><a class="site-page child" href="/books/"><i class="fa-fw fas fa-book"></i><span> 藏书阁</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/gallery/"><i class="fa-fw fas fa-photo-video"></i><span> 相册</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">VsCode | 修改首页启动页 Logo</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2024-05-03T13:11:45.000Z" title="发表于 2024-05-03 21:11:45">2024-05-03</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-06-06T03:09:11.372Z" title="更新于 2026-06-06 11:09:11">2026-06-06</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/VsCode/">VsCode</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">281</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>1分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="VsCode | 修改首页启动页 Logo"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><div class="top-img" style="background-image: url('https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png');"></div><article class="post-content" id="article-container"><h2 id="参考视频"><a href="#参考视频" class="headerlink" title="参考视频"></a>参考视频</h2><div class="liushen-tag-link"><a class="tag-Link" target="_blank" href=" https://www.bilibili.com/video/BV1Yt421w7kS/?share_source=copy_web&amp;vd_source=f5b55a19bbc981b8c6886f6d96d3b599">
-    <div class="tag-link-tips">🪧引用站外地址，不保证站点的可用性和安全性</div>
-    <div class="tag-link-bottom">
-        <div class="tag-link-left" style="background-image: url(https://cdn.qyliu.top/i/2024/07/27/66a4632bbf06e.webp);"></div>
-        <div class="tag-link-right">
-            <div class="tag-link-title">VSCode美化：自定义开屏图标以及背景</div>
-            <div class="tag-link-sitename"> ShirasuAzusa</div>
-        </div>
-        <i class="fa-solid fa-angle-right"></i>
-    </div>
-    </a></div> 
-<h2 id="最终效果："><a href="#最终效果：" class="headerlink" title="最终效果："></a>最终效果：</h2><p><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503202114.png" style="zoom:50%;"></p>
-<h2 id="插件的安装"><a href="#插件的安装" class="headerlink" title="插件的安装"></a>插件的安装</h2><p>先安装插件 Custom CSS and JS Loader<br><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210221.png" style="zoom:50%;"></p>
-<h3 id="插件配置"><a href="#插件配置" class="headerlink" title="插件配置"></a>插件配置</h3><p>Ctrl + Shift + P 输入<br><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210258.png" style="zoom:50%;"><br>打开用户设置，在末尾添加</p>
-<figure class="highlight json"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">"vscode_custom_css.imports"</span><span class="punctuation">:</span> <span class="punctuation">[</span><span class="string">""</span><span class="punctuation">]</span></span><br></pre></td></tr></tbody></table></figure>
-<p><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210455.png" style="zoom:50%;"></p>
-<h2 id="下载-Logo"><a href="#下载-Logo" class="headerlink" title="下载 Logo"></a>下载 Logo</h2><p>下载 Logo<br><a target="_blank" rel="noopener" href="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/VSCode-Thick.png">点我下载</a></p>
-<h2 id="引入图片"><a href="#引入图片" class="headerlink" title="引入图片"></a>引入图片</h2><p>创建一个文件夹 Vs_code_config，里面放入 user.css<br></p><figure class="highlight cpp"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">.editor-group-watermark &gt; .letterpress{</span><br><span class="line">  background-image: <span class="built_in">url</span>(<span class="string">"https://raw.githubusercontent.com/Aikoyori/ProgrammingVTuberLogos/main/VSCode/VSCode-Thick.png"</span>) !important;</span><br><span class="line">  opacity: <span class="number">.75</span>;</span><br><span class="line">  aspect-ratio: <span class="number">3</span>/<span class="number">2</span> !important;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure><br>但是会因为网络原因可能加载不出来。所以我们可以通过将图片转换 base64 来进行访问。<br><a target="_blank" rel="noopener" href="https://tool.chinaz.com/tools/imgtobase">base64编码在线转换网站</a><br><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503202202.png" style="zoom:50%;"><br>然后将这些编码粘贴到 url 里面，替换掉原先的网页链接并保存<br><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210845.png" style="zoom:50%;"><p></p>
-<h3 id="引入-css"><a href="#引入-css" class="headerlink" title="引入 css"></a>引入 css</h3><p>回到用户的 settings.json<br>将之前输入的改为，其中 file:/// 之后是你 user.css 存放的路径<br></p><figure class="highlight json"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">"vscode_custom_css.imports"</span><span class="punctuation">:</span> <span class="punctuation">[</span><span class="string">"file:///D:/VS_code_config/user.css"</span><span class="punctuation">]</span></span><br></pre></td></tr></tbody></table></figure><p></p>
-<h2 id="让插件生效"><a href="#让插件生效" class="headerlink" title="让插件生效"></a>让插件生效</h2><p>Ctrl + Shift + P 输入 &gt;Enable…<br><img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210126.png" style="zoom:50%;"><br>点击 Enable Custom CSS and JS<br>重启 VsCode 生效</p>
-</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://zhangbird050801.github.io">Birdy</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://zhangbird050801.github.io/post/184dbe6a.html">https://zhangbird050801.github.io/post/184dbe6a.html</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://zhangbird050801.github.io" target="_blank">Birdy の 小窝</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/%E6%95%99%E7%A8%8B/">教程</a><a class="post-meta__tags" href="/tags/VsCode/">VsCode</a><a class="post-meta__tags" href="/tags/Logo/">Logo</a></div><div class="post_share"><div class="social-share" data-image="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://npm.elemecdn.com/social-share.js/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://npm.elemecdn.com/social-share.js/dist/js/social-share.min.js" defer=""></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>赞助</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.png" target="_blank"><img class="post-qr-code-img" src="/img/wechat.png" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li><li class="reward-item"><a href="/img/alipay.png" target="_blank"><img class="post-qr-code-img" src="/img/alipay.png" alt="alipay"></a><div class="post-qr-code-desc">alipay</div></li></ul></div></div><nav class="pagination-post" id="pagination"><div class="prev-post pull-left"><a href="/post/5dd3bd60.html" title="OpenCV | 入门 | 基本操作"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2024-08-21_11-59-10.png" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="pagination-info"><div class="label">上一篇</div><div class="prev_info">OpenCV | 入门 | 基本操作</div></div></a></div><div class="next-post pull-right"><a href="/post/3345e4e9.html" title="Docker | 入门:安装与配置"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-14.png" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">Docker | 入门:安装与配置</div></div></a></div></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/post/3345e4e9.html" title="Docker | 入门:安装与配置"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-14.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-04-28</div><div class="title">Docker | 入门:安装与配置</div></div></a></div><div><a href="/post/ff8ad698.html" title="Docker | 入门：原理探究"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2024-08-21_15-50-17.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-06-10</div><div class="title">Docker | 入门：原理探究</div></div></a></div><div><a href="/post/6c4989a3.html" title="Docker | 入门：常用命令"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-39.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-06-10</div><div class="title">Docker | 入门：常用命令</div></div></a></div><div><a href="/post/5c534197.html" title="Linux | Debian | Vscode 安装与配置 C 环境"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2024-08-23_22-31-53.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-08-23</div><div class="title">Linux | Debian | Vscode 安装与配置 C 环境</div></div></a></div><div><a href="/post/250d0309.html" title="Linux | Debian | 更换 Gnome 至 Xfce4"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2024-08-23_22-25-10.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-08-23</div><div class="title">Linux | Debian | 更换 Gnome 至 Xfce4</div></div></a></div><div><a href="/post/b5141e1c.html" title="Linux | 安装并配置 Ubuntu 22.04 LTS"><img class="cover" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2024-08-21_11-54-25.png" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2024-05-24</div><div class="title">Linux | 安装并配置 Ubuntu 22.04 LTS</div></div></a></div></div></div><hr class="custom-hr"><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%A7%86%E9%A2%91"><span class="toc-number">1.</span> <span class="toc-text">参考视频</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E7%BB%88%E6%95%88%E6%9E%9C%EF%BC%9A"><span class="toc-number">2.</span> <span class="toc-text">最终效果：</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8F%92%E4%BB%B6%E7%9A%84%E5%AE%89%E8%A3%85"><span class="toc-number">3.</span> <span class="toc-text">插件的安装</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE"><span class="toc-number">3.1.</span> <span class="toc-text">插件配置</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%8B%E8%BD%BD-Logo"><span class="toc-number">4.</span> <span class="toc-text">下载 Logo</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%BC%95%E5%85%A5%E5%9B%BE%E7%89%87"><span class="toc-number">5.</span> <span class="toc-text">引入图片</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E5%85%A5-css"><span class="toc-number">5.1.</span> <span class="toc-text">引入 css</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%A9%E6%8F%92%E4%BB%B6%E7%94%9F%E6%95%88"><span class="toc-number">6.</span> <span class="toc-text">让插件生效</span></a></li></ol></div></div></div></div></main><footer id="footer" style="background: transparent"><div id="footer-wrap"><div class="copyright">©2024 - 2026 By Birdy</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://www.birdyweb.top/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=4.12.0"></script><script src="/js/main.js?v=4.12.0"></script><script src="/js/tw_cn.js?v=4.12.0"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.32/dist/fancybox/fancybox.umd.min.js"></script><script src="https://npm.elemecdn.com/instant.page/instantpage.js" type="module"></script><div class="js-pjax"><script>if (!window.MathJax) {
-  window.MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      tags: 'ams'
-    },
-    chtml: {
-      scale: 1.1
-    },
-    options: {
-      renderActions: {
-        findScript: [10, doc => {
-          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
-            const display = !!node.type.match(/; *mode=display/)
-            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
-            const text = document.createTextNode('')
-            node.parentNode.replaceChild(text, node)
-            math.start = {node: text, delim: '', n: 0}
-            math.end = {node: text, delim: '', n: 0}
-            doc.math.push(math)
-          }
-        }, '']
+    // After a deploy the stored copy may name font files that no longer exist; swap in the current faces.
+    async function refresh(hrefs, stored) {
+      await idle();
+      for (const [index, href] of hrefs.entries()) {
+        if (refreshed.has(href)) continue;
+        refreshed.add(href);
+        try {
+          const text = await readText(href);
+          if (text === stored[index]) continue;
+          const faces = parseFaces(href, text);
+          registered.get(href)?.forEach(face => document.fonts.delete(face));
+          faces.forEach(face => document.fonts.add(face));
+          registered.set(href, faces);
+          store(href, text);
+        } catch {
+          refreshed.delete(href);
+        }
       }
     }
-  }
-  
-  const script = document.createElement('script')
-  script.src = 'https://npm.elemecdn.com/mathjax@3/es5/tex-mml-chtml.js'
-  script.id = 'MathJax-script'
-  script.async = true
-  document.head.appendChild(script)
-} else {
-  MathJax.startup.document.state(0)
-  MathJax.texReset()
-  MathJax.typesetPromise()
-}</script><script>(() => {
-  const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
-  if ($mermaid.length === 0) return
-  const runMermaid = () => {
-    window.loadMermaid = true
-    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
 
-    Array.from($mermaid).forEach((item, index) => {
-      const mermaidSrc = item.firstElementChild
-      const mermaidThemeConfig = '%%{init:{ \'theme\':\'' + theme + '\'}}%%\n'
-      const mermaidID = 'mermaid-' + index
-      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
-
-      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
-
-      const renderV10 = () => {
-        renderFn.then(({svg}) => {
-          mermaidSrc.insertAdjacentHTML('afterend', svg)
-        })
+    async function load() {
+      const links = [...document.querySelectorAll('meta[data-rounded-font]')];
+      if (!window.FontFace || !window.CSSStyleSheet || !CSSStyleSheet.prototype.replaceSync || !document.fonts) {
+        fallback(links);
+        return;
       }
-
-      const renderV9 = svg => {
-        mermaidSrc.insertAdjacentHTML('afterend', svg)
+      const hrefs = links.map(link => new URL(link.content, location.href).href);
+      if (hrefs.every(href => registered.has(href))) {
+        register(links, hrefs, []);
+        return;
       }
-
-      typeof renderFn === 'string' ? renderV9(renderFn) : renderV10()
-    })
-  }
-
-  const loadMermaid = () => {
-    window.loadMermaid ? runMermaid() : getScript('https://npm.elemecdn.com/mermaid/dist/mermaid.min.js').then(runMermaid)
-  }
-
-  btf.addGlobalFn('themeChange', runMermaid, 'mermaid')
-
-  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
-})()</script><script>(() => {
-  const initValine = () => {
-    const valine = new Valine(Object.assign({
-      el: '#vcomment',
-      appId: 'EOIcfhHEE25S3QAVOLDHgEDn-gzGzoHsz',
-      appKey: 't3x9BkO2af4158r1mLGUPwBh',
-      avatar: 'wavatar',
-      serverURLs: 'https://eoicfhhe.lc-cn-n1-shared.com',
-      emojiMaps: "",
-      path: window.location.pathname,
-      visitor: true
-    }, null))
-  }
-
-  const loadValine = async () => {
-    if (typeof Valine === 'function') initValine()
-    else {
-      await getScript('https://npm.elemecdn.com/valine/dist/Valine.min.js')
-      initValine()
-    }
-  }
-
-  if ('Valine' === 'Valine' || !true) {
-    if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
-    else setTimeout(loadValine, 0)
-  } else {
-    window.loadOtherComment = loadValine
-  }
-})()</script></div><script src="/js/cursor.js"></script><script src="/js/sakura.js"></script><script src="/js/modify.js"></script><script data-pjax="" src="/js/waterfall.js"></script><script data-pjax="" src="/js/essay.js"></script><script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XFLhdecowmG';</script><script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script><canvas class="fireworks" mobile="false"></canvas><script src="https://npm.elemecdn.com/butterfly-extsrc@1/dist/fireworks.min.js"></script><script id="canvas_nest" defer="defer" color="0,0,255" opacity="0.7" zindex="-1" count="99" mobile="false" src="https://npm.elemecdn.com/butterfly-extsrc@1/dist/canvas-nest.min.js"></script><script src="https://npm.elemecdn.com/butterfly-extsrc@1/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
-POWERMODE.shake = false;
-POWERMODE.mobile = false;
-document.body.addEventListener('input', POWERMODE);
-</script><script src="https://npm.elemecdn.com/pjax/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
-
-var pjax = new Pjax({
-  elements: 'a:not([target="_blank"])',
-  selectors: pjaxSelectors,
-  cacheBust: false,
-  analytics: false,
-  scrollRestoration: false
-})
-
-document.addEventListener('pjax:send', function () {
-
-  // removeEventListener
-  btf.removeGlobalFnEvent('pjax')
-  btf.removeGlobalFnEvent('themeChange')
-
-  document.getElementById('rightside').classList.remove('rightside-show')
-  
-  if (window.aplayers) {
-    for (let i = 0; i < window.aplayers.length; i++) {
-      if (!window.aplayers[i].options.fixed) {
-        window.aplayers[i].destroy()
+      const stored = hrefs.map(readStored);
+      if (stored.every(Boolean)) {
+        try {
+          register(links, hrefs, hrefs.map((href, index) => parseFaces(href, stored[index])));
+          void refresh(hrefs, stored);
+          return;
+        } catch (error) {
+          console.warn('[fonts] Stored stylesheet is unusable; loading it again', error);
+          hrefs.forEach(forget);
+        }
+      }
+      try {
+        // Font descriptions should not compete with the cover and page styles before the first content frame.
+        await afterFirstContent();
+        const texts = await Promise.all(hrefs.map(readText));
+        const groups = hrefs.map((href, index) => parseFaces(href, texts[index]));
+        // Register both weights together after the first frame, avoiding two document-wide stylesheet updates.
+        await idle();
+        register(links, hrefs, groups);
+        hrefs.forEach((href, index) => store(href, texts[index]));
+      } catch (error) {
+        console.error('[fonts] Loading failed', error);
+        fallback(links);
       }
     }
+
+    // The first page-load event arrives while the initial load may still be fetching; run loads one at a time.
+    let queue = Promise.resolve();
+    const loadFonts = () => {
+      queue = queue.then(load, load);
+      return queue;
+    };
+
+    window.__koharuRoundedFonts = loadFonts;
+    document.addEventListener('astro:page-load', loadFonts);
+    loadFonts();
+  })();
+</script> <!-- SEO 元数据由 astro-seo 管理 --> <title>VsCode | 修改首页启动页 Logo | VsCode | Birdy の 小窝</title>  <link rel="canonical" href="https://birdyweb.top/post/184dbe6a/"> <meta name="description" content="修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo"> <meta name="robots" content="index, follow"> <meta property="og:title" content="VsCode | 修改首页启动页 Logo | VsCode | Birdy の 小窝"> <meta property="og:type" content="website"> <meta property="og:image" content="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png"> <meta property="og:url" content="https://birdyweb.top/post/184dbe6a/">  <meta property="og:description" content="修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo">    <meta property="og:site_name" content="Birdy">    <meta name="twitter:card" content="summary_large_image">  <meta name="twitter:title" content="VsCode | 修改首页启动页 Logo | VsCode | Birdy の 小窝"> <meta name="twitter:image" content="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png">  <meta name="twitter:description" content="修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo">   <meta name="author" content="Birdy">   <meta name="keywords" content="VsCode, 教程, 博客, Astro, 技术, 前端">  <link rel="alternate" type="application/rss+xml" title="Birdy の 小窝" href="https://birdyweb.top/rss.xml">   <meta name="astro-view-transitions-enabled" content="true"> <meta name="astro-view-transitions-fallback" content="animate"> <script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.B0pGHJFL.js"></script> <style>.astro-loading-indicator {
+  pointer-events: none;
+  background-color: #e9536a;
+  position: fixed;
+  z-index: 1031;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  transition: transform 300ms ease-out, opacity 150ms 150ms ease-in;
+	transform: translate3d(0, 0, 0) scaleX(var(--progress, 0));
+  transform-origin: 0;
+}
+
+[dir="rtl"] .astro-loading-indicator {
+  transform-origin: 100% 0;
+}
+</style> <script>(function(){const className = "astro-loading-indicator";
+const animationDuration = 300;
+const threshold = 200;
+
+(() => {
+  let progress = 0.25
+  let opacity = 0
+  /** @type {number | undefined} */
+  let trickleInterval = undefined
+  /** @type {number | undefined} */
+  let thresholdTimeout = undefined;
+
+  const element = document.createElement("div")
+  element.classList.add(className)
+  element.ariaHidden = "true"
+
+  /** @param {typeof progress} _progress */
+  const setProgress = (_progress) => {
+    progress = _progress
+    element.style.setProperty('--progress', String(progress))
   }
 
-  typeof typed === 'object' && typed.destroy()
+  /** @param {typeof opacity} _opacity */
+  const setOpacity = (_opacity) => {
+    opacity = _opacity
+    element.style.setProperty('opacity', String(opacity))
+  }
 
-  //reset readmode
-  const $bodyClassList = document.body.classList
-  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+  setOpacity(opacity)
 
-  typeof disqusjs === 'object' && disqusjs.destroy()
-})
-
-document.addEventListener('pjax:complete', function () {
-  window.refreshFn()
-
-  document.querySelectorAll('script[data-pjax]').forEach(item => {
-    const newScript = document.createElement('script')
-    const content = item.text || item.textContent || item.innerHTML || ""
-    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
-    newScript.appendChild(document.createTextNode(content))
-    item.parentNode.replaceChild(newScript, item)
+  document.addEventListener("DOMContentLoaded", () => {
+    document.body.prepend(element)
   })
 
-  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+  document.addEventListener("astro:before-preparation", () => {
+    thresholdTimeout = setTimeout(() => {
+      setOpacity(1)
+      trickleInterval = window.setInterval(() => {
+        setProgress(progress + Math.random() * 0.03)
+      }, animationDuration)
+    }, threshold)
+  })
 
-  typeof panguInit === 'function' && panguInit()
-
-  // google analytics
-  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
-
-  // baidu analytics
-  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
-
-  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
-
-  // prismjs
-  typeof Prism === 'object' && Prism.highlightAll()
-})
-
-document.addEventListener('pjax:error', e => {
-  if (e.request.status === 404) {
-    pjax.loadUrl('/404.html')
-  }
-})</script><script async="" data-pjax="" src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=4.12.0"></script></div></div><!-- hexo injector body_end start --><script data-pjax="">
-  function butterfly_footer_beautify_injector_config(){
-    var parent_div_git = document.getElementById('footer');
-    var item_html = '<footer id="footer" style="background: transparent"><div id="footer_icons"><div><a class="icon_link" target="_blank" rel="noopener external nofollow" href="https://birdyweb.top/" title="个人主页"><i class="fa-solid fa-compass"></i></a><a class="icon_link" target="_blank" rel="noopener external nofollow" href="https://res.abeim.cn/api/qq/?qq=2944006086" title="联系QQ"><i class="fa-brands fa-qq"></i></a><a class="icon_link" href="/wechat/" title="联系微信" data-pjax-state="data-pjax-state"><i class="fa-brands fa-weixin"></i></a><a class="icon_link" target="_blank" rel="noopener external nofollow" href="mailto:marcus@marcus233.top" title="发送邮件"><i class="fa-solid fa-envelope"></i></a></div><img class="footer_logo" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/78243168.png" onclick="btf.scrollToDest(0,500)" title="返回顶部"/><div><a class="icon_link" target="_blank" rel="noopener external nofollow" href="https://github.com/zhangbird050801" title="Github主页"><i class="fa-brands fa-github"></i></a><a class="icon_link" target="_blank" rel="noopener external nofollow" href="https://space.bilibili.com/287677710" title="哔哩哔哩主页"><i class="fa-brands fa-bilibili"></i></a><a class="icon_link" href="/stars/" title="藏宝阁" data-pjax-state="data-pjax-state"><i class="fa-solid fa-star"></i></a><a class="icon_link" href="/message/" title="留言" data-pjax-state="data-pjax-state"><i class="fa-solid fa-comment"></i></a></div></div><div id="footer_content"><div class="footer-group"><h3 class="footer-title">直达</h3><div class="footer-links"><a class="footer-item" href="/books/" data-pjax-state="data-pjax-state">藏书阁</a><a class="footer-item" href="/essay/" data-pjax-state="data-pjax-state">空间说说</a><a class="footer-item" href="/music/" data-pjax-state="data-pjax-state">音乐</a></div></div><div class="footer-group"><h3 class="footer-title">关于</h3><div class="footer-links"><a class="footer-item" href="/about/" data-pjax-state="data-pjax-state">关于我</a><a class="footer-item" href="/gallery/" data-pjax-state="data-pjax-state">我的相册</a></div></div><div class="footer-group"><h3 class="footer-title">分类</h3><div class="footer-links"><a class="footer-item" href="/categories/" data-pjax-state="data-pjax-state">博客分类</a><a class="footer-item" href="/categories/技术/" data-pjax-state="data-pjax-state">技术</a><a class="footer-item" href="/categories/" data-pjax-state="data-pjax-state">查看全部</a></div></div></div><div id="footer-bottom"><div class="footer-bottom-content"><div class="footer-bottom-left"><span class="copyright">&copy;2024 - 2026 By <a target="_blank" rel="noopener" href="https://birdyweb.top/" title="点击访问&quot;Birdy&quot;的主页" style="margin-left:5px">Birdy</a></span><div><a class="footer-bottom-link" target="_blank" href="https://www.cloudflare-cn.com/enterprise/" rel="noopener external nofollow" title="站点加速">CloudFlare</a></div></div><div class="footer-bottom-right"><div id="runtime" title="已运行时长">本站已运行：0 天 0 时 0 分 0 秒</div><div><a class="footer-bottom-link" target="_blank" href="https://hexo.io/zh-cn/" rel="noopener external nofollow" title="框架">Hexo</a><a class="footer-bottom-link" target="_blank" href="https://butterfly.js.org/" rel="noopener external nofollow" title="主题">Butterfly</a></div></div></div></div></footer>';
-    console.log('已挂载butterfly_footer_beautify')
-    parent_div_git.innerHTML=item_html
+  document.addEventListener("astro:before-swap", (ev) => {
+    if (!thresholdTimeout) {
+      return
     }
-  var elist = 'undefined'.split(',');
-  var cpage = location.pathname;
-  var epage = 'all';
-  var flag = 0;
+    window.clearTimeout(thresholdTimeout)
 
-  for (var i=0;i<elist.length;i++){
-    if (cpage.includes(elist[i])){
-      flag++;
+    ev.newDocument.body.prepend(element)
+    window.clearInterval(trickleInterval)
+    trickleInterval = undefined
+
+    setProgress(1)
+    window.setTimeout(() => {
+      setOpacity(0)
+    }, animationDuration / 2)
+
+    window.setTimeout(() => {
+      setProgress(0.25)
+    }, animationDuration * 2)
+  })
+})()
+})();</script><script type="application/json" data-tooltips-options>{"interactive":false}</script> <script type="module" src="/_astro/Tooltips.astro_astro_type_script_index_0_lang.C5vMEGmV.js"></script><script>
+  // 主题系统 - 立即执行以防止 FOUC（无样式内容闪烁）
+  // 优先级：1. 用户手动选择 > 2. 系统偏好
+  (function() {
+    function getTheme() {
+      // 用户明确选择了主题
+      if (localStorage.theme === 'dark') return 'dark';
+      if (localStorage.theme === 'light') return 'light';
+      // 未设置，跟随系统偏好
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
-  }
 
-  if ((epage ==='all')&&(flag == 0)){
-    butterfly_footer_beautify_injector_config();
-  }
-  else if (epage === cpage){
-    butterfly_footer_beautify_injector_config();
-  }
-  </script><script defer="" src="https://cdn1.tianli0.top/npm/hexo-butterfly-footer-marcus/lib/footer.min.js"></script><!-- hexo injector body_end end --><script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginModelPath":"assets/","model":{"jsonPath":"/live2dw/assets/hijiki.model.json"},"display":{"position":"right","width":300,"height":600},"mobile":{"show":true},"rect":"opacity:0.7","log":false,"pluginJsPath":"lib/","pluginRootPath":"live2dw/","tagMode":false});</script></body></html>
+    function applyTheme(theme, target) {
+      var root = target || document.documentElement;
+      root.classList.toggle('dark', theme === 'dark');
+      root.dataset.theme = theme; // For astro-mermaid autoTheme
+    }
+
+    // 立即应用主题
+    applyTheme(getTheme());
+
+    // 监听系统主题偏好变化
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function() {
+      // 仅当用户未明确选择主题时自动切换
+      if (!('theme' in localStorage)) {
+        applyTheme(getTheme());
+      }
+    });
+
+    // 先写进新页面的 <html>：swap 会清空根元素属性，期间若有样式计算（如恢复持久化元素的焦点）也能拿到正确主题
+    document.addEventListener('astro:before-swap', function(event) {
+      applyTheme(getTheme(), event.newDocument.documentElement);
+    });
+
+    // View Transition 切换页面后重新应用主题（在 DOM 渲染前）
+    document.addEventListener('astro:after-swap', function() {
+      applyTheme(getTheme());
+    });
+  })();
+</script> <script>(function(){const christmasFeatureEnabled = false;
+
+  // 立即执行圣诞状态检查 否则彩灯等会闪烁
+  (function () {
+    // 如果构建时配置关闭，则始终不启用
+    if (!christmasFeatureEnabled) {
+      document.documentElement.classList.remove('christmas');
+      return;
+    }
+    // 否则使用用户偏好
+    var stored = localStorage.getItem('christmas-enabled');
+    var enabled = stored !== 'false'; // 默认启用
+    document.documentElement.classList.toggle('christmas', enabled);
+  })();
+})();</script> <script>(function(){const STORAGE_KEYS = {"fontPreset":"reader-font-preset","fontFamily":"reader-font-family","fontSize":"reader-font-size","lineHeight":"reader-line-height","measure":"reader-measure","justify":"reader-justify","scrollProgress":"site-scroll-progress","bgmWidget":"site-bgm-widget","motionLevel":"site-motion-level","legacyMasterMotion":"site-master-motion","wave":"site-wave"};
+const READER_DEFAULTS = {"fontPreset":"round","fontSize":16,"lineHeight":1.8,"measure":null,"justify":false};
+const READER_FONT_FAMILY_MAX_LENGTH = 128;
+const GENERAL_DEFAULTS = {"scrollProgress":true,"bgmWidget":true,"wave":true};
+const FONT_PRESETS = ["round","system","serif","wenkai"];
+const WENKAI_STYLESHEET_ID = "lxgw-wenkai-webfont";
+const WENKAI_STYLESHEET_HREF = "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css";
+const MOTION_LEVELS = ["lively","subtle","reduced"];
+const MOTION_DEFAULT_LEVEL = "lively";
+
+  // Apply settings immediately to prevent a flash of default reader styles.
+  // Defaults and keys are injected from src/store/settings-constants.ts (single source of truth).
+  (function () {
+    var reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function readPositiveNumber(key, fallback) {
+      var stored = parseFloat(localStorage.getItem(key));
+      return isFinite(stored) && stored > 0 ? stored : fallback;
+    }
+    function readOptionalPositiveNumber(key) {
+      var stored = parseFloat(localStorage.getItem(key));
+      return isFinite(stored) && stored > 0 ? stored : null;
+    }
+    function readBoolean(key, fallback) {
+      var stored = localStorage.getItem(key);
+      return stored === null ? fallback : stored === 'true';
+    }
+    function readMotionLevel() {
+      var stored = localStorage.getItem(STORAGE_KEYS.motionLevel);
+      if (MOTION_LEVELS.indexOf(stored) !== -1) return stored;
+      if (localStorage.getItem(STORAGE_KEYS.legacyMasterMotion) === 'true') return 'reduced';
+      return MOTION_DEFAULT_LEVEL;
+    }
+    function quoteFontFamily(family) {
+      var serialized = '"';
+      for (var character of family) {
+        var codePoint = character.codePointAt(0);
+        if (codePoint === 0) {
+          serialized += '\uFFFD';
+        } else if ((codePoint >= 0x01 && codePoint <= 0x1f) || codePoint === 0x7f) {
+          serialized += '\\' + codePoint.toString(16) + ' ';
+        } else if (character === '"' || character === '\\') {
+          serialized += '\\' + character;
+        } else {
+          serialized += character;
+        }
+      }
+      return serialized + '"';
+    }
+    function applySettings(target) {
+      var root = target || document.documentElement;
+      var stored = localStorage.getItem(STORAGE_KEYS.fontPreset);
+      var preset = FONT_PRESETS.indexOf(stored) !== -1 ? stored : READER_DEFAULTS.fontPreset;
+      root.setAttribute('data-font-preset', preset);
+      var fontFamily = (localStorage.getItem(STORAGE_KEYS.fontFamily) || '')
+        .trim()
+        .slice(0, READER_FONT_FAMILY_MAX_LENGTH);
+      if (fontFamily) {
+        root.setAttribute('data-reader-font', 'local');
+        root.style.setProperty('--reader-font-family', quoteFontFamily(fontFamily));
+      } else {
+        root.removeAttribute('data-reader-font');
+        root.style.removeProperty('--reader-font-family');
+      }
+      var fontSize = readPositiveNumber(STORAGE_KEYS.fontSize, READER_DEFAULTS.fontSize);
+      root.style.setProperty('--reader-font-size', fontSize + 'px');
+      root.style.setProperty('--reader-line-height', String(readPositiveNumber(STORAGE_KEYS.lineHeight, READER_DEFAULTS.lineHeight)));
+      var measure = readOptionalPositiveNumber(STORAGE_KEYS.measure);
+      if (measure === null) {
+        root.style.removeProperty('--reader-measure');
+      } else {
+        // Convert ch to px so headings and body text share one absolute content width.
+        root.style.setProperty('--reader-measure', measure * 0.5 * fontSize + 'px');
+      }
+      root.classList.toggle('reader-justify', readBoolean(STORAGE_KEYS.justify, READER_DEFAULTS.justify));
+      var motionLevel = readMotionLevel();
+      root.dataset.motion = motionLevel;
+      root.classList.toggle('motion-off', motionLevel === 'reduced' || reducedMotionQuery.matches);
+      root.classList.toggle('wave-off', !readBoolean(STORAGE_KEYS.wave, GENERAL_DEFAULTS.wave));
+      // Load WenKai only when the matching preset is selected.
+      if (preset === 'wenkai' && !fontFamily && !document.getElementById(WENKAI_STYLESHEET_ID)) {
+        var link = document.createElement('link');
+        link.id = WENKAI_STYLESHEET_ID;
+        link.rel = 'stylesheet';
+        link.href = WENKAI_STYLESHEET_HREF;
+        document.head.appendChild(link);
+      }
+    }
+
+    // Apply before the first frame.
+    applySettings();
+    reducedMotionQuery.addEventListener('change', function () {
+      applySettings();
+    });
+
+    // Write into the incoming <html> as well: the swap clears the root's attributes, and a style pass
+    // during it (e.g. re-focusing a persisted element) must not see the defaults.
+    document.addEventListener('astro:before-swap', function (event) {
+      applySettings(event.newDocument.documentElement);
+    });
+
+    // Reapply before Astro renders the swapped page.
+    document.addEventListener('astro:after-swap', function () {
+      applySettings();
+    });
+  })();
+})();</script> <noscript> <style>
+    /* Long code blocks ship pre-collapsed; without JS the toolbar never hydrates, so force them open. */
+    html .prose .code-block-wrapper > pre {
+      grid-template-rows: 1fr;
+      border-width: 1px;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+    html .prose .code-block-wrapper.code-collapsed > pre > code {
+      height: auto;
+      content-visibility: visible;
+      contain-intrinsic-height: none;
+      mask-image: none;
+      overflow-x: auto;
+      overflow-y: visible;
+      padding-block: 1rem;
+    }
+    html .prose .code-block-wrapper > .code-block-wrapper-toolbar-mount,
+    html .prose .code-block-wrapper > .code-block-title-placeholder {
+      display: none;
+    }
+  </style> </noscript><!-- 子页面可通过 slot="head" 注入额外的 head 内容（如 JSON-LD） --><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"VsCode | 修改首页启动页 Logo","description":"修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo","keywords":["VsCode, 教程","博客","Astro","技术","前端"],"author":{"@type":"Person","name":"Birdy","url":"https://birdyweb.top/"},"datePublished":"2024-05-03","image":"https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/Snipaste_2025-05-01_15-19-26.png","mainEntityOfPage":"https://birdyweb.top/post/184dbe6a/"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://birdyweb.top/"},{"@type":"ListItem","position":2,"name":"VsCode","item":"https://birdyweb.top/categories/"},{"@type":"ListItem","position":3,"name":"VsCode | 修改首页启动页 Logo"}]}</script><link rel="stylesheet" href="/katex/katex.min.css"><style>.cat-404-container[data-astro-cid-ibpinaeu]{--c-stroke:#f5a0b8;--c-head-bg:#f5a0b81a;--c-ear-fill:#f5b4a033;--c-nose:#f5b0a0;--c-features:#666;--anim-dur:6s;flex-direction:column;justify-content:center;align-items:center;width:100%;font-family:寒蝉全圆体,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;display:flex;overflow:hidden}.dark .cat-404-container[data-astro-cid-ibpinaeu]{--c-stroke:#f18bb3b3;--c-head-bg:#f18bb31a;--c-ear-fill:#f0a38726;--c-nose:#f0a387cc;--c-features:#bbb}.cat-404[data-astro-cid-ibpinaeu]{width:100%;max-width:500px;height:auto;overflow:visible}.debug-paused[data-astro-cid-ibpinaeu] [data-astro-cid-ibpinaeu]{animation-play-state:paused!important;animation-delay:-3s!important}.digit-0-bg[data-astro-cid-ibpinaeu]{fill:var(--c-head-bg);opacity:0;transform-origin:50%;animation:head-bg var(--anim-dur) ease-in-out infinite}.digit-0-outline[data-astro-cid-ibpinaeu]{fill:none;stroke:var(--c-stroke);stroke-width:12px;stroke-linecap:round;transform-origin:50%;animation:head-outline var(--anim-dur) ease-in-out infinite}.nose[data-astro-cid-ibpinaeu]{fill:var(--c-nose)}@keyframes head-bg{0%,20%{rx:35;ry:70;opacity:0}35%,75%{rx:130;ry:95;opacity:1}90%,to{rx:35;ry:70;opacity:0}}@keyframes head-outline{0%,20%{rx:35;ry:70;stroke-width:12px}35%,75%{rx:130;ry:95;stroke-width:8px}90%,to{rx:35;ry:70;stroke-width:12px}}.ear-shape[data-astro-cid-ibpinaeu]{fill:none;stroke:var(--c-stroke);stroke-width:12px;stroke-linecap:round;stroke-linejoin:round}.stem[data-astro-cid-ibpinaeu]{stroke:var(--c-stroke);stroke-width:12px;stroke-linecap:round}.left-ear-path[data-astro-cid-ibpinaeu]{animation:left-ear-morph var(--anim-dur) ease-in-out infinite, ear-color-l var(--anim-dur) ease-in-out infinite}@keyframes left-ear-morph{0%,20%{d:path("M220,140 L160,220 Q190,220 220,220 Z")}35%,75%{d:path("M180,50 L200,140 Q230,115 260,110 Z")}90%,to{d:path("M220,140 L160,220 Q190,220 220,220 Z")}}.left-4[data-astro-cid-ibpinaeu] .stem[data-astro-cid-ibpinaeu]{animation:stem-fade var(--anim-dur) ease-in-out infinite}.right-ear-path[data-astro-cid-ibpinaeu]{animation:right-ear-morph var(--anim-dur) ease-in-out infinite, ear-color-r var(--anim-dur) ease-in-out infinite}@keyframes right-ear-morph{0%,20%{d:path("M440,140 L380,220 Q410,220 440,220 Z")}35%,75%{d:path("M420,50 L340,110 Q370,115 400,140 Z")}90%,to{d:path("M440,140 L380,220 Q410,220 440,220 Z")}}.right-4[data-astro-cid-ibpinaeu] .stem[data-astro-cid-ibpinaeu]{animation:stem-fade var(--anim-dur) ease-in-out infinite}@keyframes stem-fade{0%,20%{opacity:1;stroke-dasharray:200;stroke-dashoffset:0}30%,80%{opacity:0;stroke-dashoffset:200px}90%,to{opacity:1;stroke-dashoffset:0}}@keyframes ear-color-l{0%,20%{fill:#0000;stroke-width:12px}35%,75%{fill:var(--c-ear-fill);stroke-width:6px;stroke:var(--c-stroke)}90%,to{fill:#0000;stroke-width:12px}}@keyframes ear-color-r{0%,20%{fill:#0000;stroke-width:12px}35%,75%{fill:var(--c-ear-fill);stroke-width:6px;stroke:var(--c-stroke)}90%,to{fill:#0000;stroke-width:12px}}.face-features[data-astro-cid-ibpinaeu]{animation:features-fade var(--anim-dur) ease-in-out infinite;transform-origin:300px 200px}@keyframes features-fade{0%,25%{opacity:0;transform:scale(.9)}35%,75%{opacity:1;transform:scale(1)}85%,to{opacity:0;transform:scale(.9)}}@keyframes whiskers-twitch{0%,35%{transform:rotate(0)}40%{transform:rotate(3deg)}45%{transform:rotate(-3deg)}50%,to{transform:rotate(0)}}.eye[data-astro-cid-ibpinaeu]{fill:var(--c-features)}.eye-highlight[data-astro-cid-ibpinaeu]{fill:#fff}.mouth[data-astro-cid-ibpinaeu]{stroke:var(--c-features);stroke-width:3px;fill:none;stroke-linecap:round}.whiskers[data-astro-cid-ibpinaeu]{stroke:var(--c-features);stroke-width:2px;stroke-linecap:round;fill:none;animation:whiskers-twitch var(--anim-dur) ease-in-out infinite;transform-origin:300px 200px}.message-container[data-astro-cid-ibpinaeu]{margin-top:1.5rem}.fade-text[data-astro-cid-ibpinaeu]{color:#999;text-align:center;font-size:1.25rem;font-weight:500}@media (prefers-color-scheme:dark){.fade-text[data-astro-cid-ibpinaeu]{color:#aaa}}.actions[data-astro-cid-ibpinaeu]{gap:1rem;margin-top:2rem;display:flex}.action-btn[data-astro-cid-ibpinaeu]{border-radius:.75rem;align-items:center;gap:.5rem;padding:.75rem 1.5rem;font-size:.95rem;font-weight:600;text-decoration:none;transition:all .3s cubic-bezier(.4,0,.2,1);display:flex;position:relative;overflow:hidden}.home-btn[data-astro-cid-ibpinaeu]{color:#fff;background:linear-gradient(135deg,#ed6ea0 0%,#ec8c69 100%);box-shadow:0 2px 8px #ed6ea040}.home-btn[data-astro-cid-ibpinaeu]:hover{transform:translateY(-2px)scale(1.02);box-shadow:0 6px 20px #ed6ea059}.archive-btn[data-astro-cid-ibpinaeu]{color:#ed6ea0;background:linear-gradient(135deg,#ed6ea00f 0%,#ec8c690f 100%);border:2px solid #ed6ea040}.archive-btn[data-astro-cid-ibpinaeu]:hover{background:linear-gradient(135deg,#ed6ea01f 0%,#ec8c691f 100%);border-color:#ed6ea066;transform:translateY(-2px)scale(1.02)}@media (prefers-color-scheme:dark){.home-btn[data-astro-cid-ibpinaeu]{background:linear-gradient(135deg,#f18bb3e6 0%,#f0a387e6 100%);box-shadow:0 2px 8px #f18bb34d}.home-btn[data-astro-cid-ibpinaeu]:hover{box-shadow:0 6px 20px #f18bb366}.archive-btn[data-astro-cid-ibpinaeu]{color:#f18bb3;background:linear-gradient(135deg,#f18bb314 0%,#f0a38714 100%);border-color:#f18bb34d}.archive-btn[data-astro-cid-ibpinaeu]:hover{background:linear-gradient(135deg,#f18bb32e 0%,#f0a3872e 100%);border-color:#f18bb380}}
+</style><link rel="stylesheet" href="/_astro/TweetEmbed.Cj6wDIx1.css"><link rel="stylesheet" href="/_astro/TwoColumnLayout.DoIfLx9q.css"><style>.friend-card[data-astro-cid-ljdnbwc6]{background:color-mix(in oklab, hsl(var(--muted)) 45%, hsl(var(--card)));min-width:0;box-shadow:inset 0 0 0 1px hsl(var(--border) / .6);color:hsl(var(--foreground));border-radius:1rem;align-items:center;gap:.875rem;padding:.875rem 1rem;transition:background-color .24s,box-shadow .24s;display:flex;position:relative}.friend-card[data-astro-cid-ljdnbwc6]:focus-visible{outline:2px solid hsl(var(--primary));outline-offset:3px}.friend-avatar[data-astro-cid-ljdnbwc6]{background:hsl(var(--card));width:3.5rem;height:3.5rem;box-shadow:0 0 0 2px hsl(var(--card)), 0 0 0 3.5px color-mix(in oklab, var(--friend-color) 70%, transparent);border-radius:50%;flex-shrink:0;position:relative;overflow:hidden}.friend-copy[data-astro-cid-ljdnbwc6]{flex-direction:column;flex:1;gap:.25rem;min-width:0;display:flex}.friend-heading[data-astro-cid-ljdnbwc6]{align-items:baseline;gap:.5rem;min-width:0;padding-right:1rem;display:flex}.friend-name[data-astro-cid-ljdnbwc6]{text-overflow:ellipsis;white-space:nowrap;flex-shrink:0;max-width:70%;font-size:.9375rem;line-height:1.4;transition:color .2s;overflow:hidden}.friend-site[data-astro-cid-ljdnbwc6]{min-width:0;color:hsl(var(--muted-foreground));text-overflow:ellipsis;white-space:nowrap;font-size:.75rem;overflow:hidden}.friend-desc[data-astro-cid-ljdnbwc6]{color:hsl(var(--muted-foreground));-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:.8125rem;line-height:1.5;display:-webkit-box;overflow:hidden}.friend-arrow[data-astro-cid-ljdnbwc6]{width:.875rem;height:.875rem;color:color-mix(in oklab, var(--friend-color) 70%, hsl(var(--foreground)));opacity:0;position:absolute;top:.625rem;right:.625rem}@media (hover:hover) and (pointer:fine){.friend-card[data-astro-cid-ljdnbwc6]:hover{background:color-mix(in oklab, var(--friend-color) 10%, hsl(var(--card)));box-shadow:inset 0 0 0 1px color-mix(in oklab, var(--friend-color) 40%, hsl(var(--border))), 0 10px 24px -16px color-mix(in oklab, var(--friend-color) 80%, transparent)}.friend-card[data-astro-cid-ljdnbwc6]:hover .friend-name[data-astro-cid-ljdnbwc6]{color:color-mix(in oklab, var(--friend-color) 65%, hsl(var(--foreground)))}html:not(.dark) .friend-card[data-astro-cid-ljdnbwc6]:hover .friend-name[data-astro-cid-ljdnbwc6]{color:color-mix(in oklab, var(--friend-color) 35%, hsl(var(--foreground)))}.friend-card[data-astro-cid-ljdnbwc6]:hover .friend-arrow[data-astro-cid-ljdnbwc6]{opacity:1}@media (prefers-reduced-motion:no-preference){html:not([data-motion=reduced]) .friend-avatar[data-astro-cid-ljdnbwc6]{transition:transform .42s cubic-bezier(.34,1.4,.64,1),box-shadow .24s}html:not([data-motion=reduced]) .friend-arrow[data-astro-cid-ljdnbwc6]{transition:transform .26s cubic-bezier(.2,.8,.2,1),opacity .2s;transform:translate(-4px,4px)}html:not([data-motion=reduced]) .friend-card[data-astro-cid-ljdnbwc6]:hover .friend-avatar[data-astro-cid-ljdnbwc6]{box-shadow:0 0 0 2px hsl(var(--card)), 0 0 0 4px var(--friend-color), 0 6px 16px -6px color-mix(in oklab, var(--friend-color) 80%, transparent);transform:rotate(-8deg)scale(1.06)}html:not([data-motion=reduced]) .friend-card[data-astro-cid-ljdnbwc6]:hover .friend-arrow[data-astro-cid-ljdnbwc6]{transform:translate(0)}}}@media (hover:none) and (pointer:coarse) and (prefers-reduced-motion:no-preference){html:is([data-motion=lively],[data-motion=subtle]) .friend-card[data-astro-cid-ljdnbwc6]{transition:transform .18s ease-out}html:is([data-motion=lively],[data-motion=subtle]) .friend-card[data-astro-cid-ljdnbwc6]:active{transform:scale(.98)}}.friends-grid[data-astro-cid-xhmynqea]{grid-template-columns:repeat(3,minmax(0,1fr));gap:.875rem}.friends-group-tabs[data-astro-cid-xhmynqea]{margin-bottom:.5rem}.friends-section[data-astro-cid-xhmynqea]{scroll-margin-top:5rem}.friends-section[data-astro-cid-xhmynqea]+.friends-section[data-astro-cid-xhmynqea]{margin-top:2rem}[data-astro-cid-xhmynqea][data-friends-grid]:not([data-friends-active]) .friends-section[data-astro-cid-xhmynqea][data-empty],[data-astro-cid-xhmynqea][data-friends-active] [data-astro-cid-xhmynqea][data-friends-empty]{display:none}.friends-section-rule[data-astro-cid-xhmynqea]{margin-top:1.25rem}.friends-section-desc[data-astro-cid-xhmynqea]{color:hsl(var(--muted-foreground));margin:-.25rem 0 .875rem;font-size:.8125rem}.friends-section-rule[data-astro-cid-xhmynqea]+.friends-grid[data-astro-cid-xhmynqea],.friends-section-rule[data-astro-cid-xhmynqea]+.friends-section-empty[data-astro-cid-xhmynqea]{margin-top:.875rem}.friends-section-empty[data-astro-cid-xhmynqea]{background:color-mix(in oklab, hsl(var(--muted)) 45%, hsl(var(--card)));text-align:center;border-radius:1rem;flex-direction:column;justify-content:center;align-items:center;gap:.25rem;min-height:8rem;display:flex}@media (width<=1199px){.friends-grid[data-astro-cid-xhmynqea]{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (width<=600px){.friends-grid[data-astro-cid-xhmynqea]{grid-template-columns:minmax(0,1fr);gap:.625rem}}
+.flip-card[data-astro-cid-zwsxqmrs]{perspective:1000px;background-color:#0000;position:relative}.flip-card[data-astro-cid-zwsxqmrs]:before{content:"";z-index:10;pointer-events:none;position:absolute;inset:0}.flip-card-inner[data-astro-cid-zwsxqmrs]{text-align:center;width:100%;height:100%;transition:transform .72s var(--ease-in-out-quart);transform-style:preserve-3d;will-change:transform;pointer-events:none;position:relative}.flip-card[data-astro-cid-zwsxqmrs]:not(.flip-card-disabled):hover .flip-card-inner[data-astro-cid-zwsxqmrs]{transition-delay:calc(var(--delay) * 1ms);transform:rotateY(-180deg)}.flip-card-front[data-astro-cid-zwsxqmrs],.flip-card-back[data-astro-cid-zwsxqmrs]{backface-visibility:hidden;width:100%;height:100%;transform-style:preserve-3d;pointer-events:auto;border-radius:.5rem;position:absolute}.flip-card-front[data-astro-cid-zwsxqmrs]{z-index:2}.flip-card-back[data-astro-cid-zwsxqmrs]{transform:rotateY(-180deg)}.flip-card-disabled[data-astro-cid-zwsxqmrs]{cursor:not-allowed;opacity:.6}.flip-card-front[data-astro-cid-zwsxqmrs],.flip-card-back[data-astro-cid-zwsxqmrs]{transition:all calc(var(--duration) * 1ms) ease-in-out}.flip-card[data-astro-cid-zwsxqmrs]:not(.flip-card-disabled):hover .flip-card-front[data-astro-cid-zwsxqmrs],.flip-card[data-astro-cid-zwsxqmrs]:not(.flip-card-disabled):hover .flip-card-back[data-astro-cid-zwsxqmrs]{box-shadow:0 4px 8px #0000001a}
+.post-item-card[data-astro-cid-gfdrlw66]{content-visibility:auto;contain-intrinsic-size:auto 220px;transition:transform var(--dur-slow) var(--ease-out-quart), box-shadow var(--dur-slow) var(--ease-out-quart)}.post-item-card[data-astro-cid-gfdrlw66]:has(a:focus-visible){outline:2px solid hsl(var(--primary));outline-offset:3px}.post-item-cover[data-astro-cid-gfdrlw66]{transition:clip-path .9s var(--ease-out-expo)}.post-item-cover[data-astro-cid-gfdrlw66] img[data-astro-cid-gfdrlw66]{transition:scale .9s var(--ease-out-expo), filter .9s var(--ease-out-expo)}@media (hover:hover){.post-item-card[data-astro-cid-gfdrlw66]:hover{transform:translateY(-.25rem);box-shadow:0 1.25rem 2.5rem -1.25rem #e9546b66,0 .5rem 1.25rem -.75rem #5a616938}.dark .post-item-card[data-astro-cid-gfdrlw66]:hover{box-shadow:0 1.25rem 2.75rem -1.25rem #f07b9152,0 .5rem 1.5rem -.75rem #00000080}.post-item-card[data-astro-cid-gfdrlw66]:hover .post-item-cover[data-astro-cid-gfdrlw66] img[data-astro-cid-gfdrlw66]{filter:saturate(1.08);scale:1.06}.post-item-card[data-astro-cid-gfdrlw66]:hover .post-item-more[data-astro-cid-gfdrlw66]{box-shadow:0 .4rem 1.1rem -.3rem #e9546b99}}@media (hover:hover) and (width>768px){.post-item-card[data-astro-cid-gfdrlw66]:hover .clip-path-post-img-left[data-astro-cid-gfdrlw66]{clip-path:polygon(0 0,95% 0%,100% 100%,0% 100%)}.post-item-card[data-astro-cid-gfdrlw66]:hover .clip-path-post-img-right[data-astro-cid-gfdrlw66]{clip-path:polygon(0 0%,100% 0%,100% 100%,5% 100%)}}html.motion-off .post-item-card[data-astro-cid-gfdrlw66]:hover{transform:none}@media (prefers-reduced-motion:reduce){.post-item-card[data-astro-cid-gfdrlw66]:hover{transform:none}}html.christmas .post-item-card[data-astro-cid-gfdrlw66]{z-index:5;position:relative}html.christmas.dark .post-item-card[data-astro-cid-gfdrlw66]{background-color:#1a1512}
+</style><script type="module" src="/_astro/page.C3s8JDz8.js"></script><style>[data-astro-transition-scope="astro-mgb5dqnm-1"] { view-transition-name: post-title-184dbe6a; }</style><style>[data-astro-transition-scope="astro-bddlvhab-2"] { view-transition-name: page-home-sider; }@layer astro { ::view-transition-old(page-home-sider) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(page-home-sider) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(page-home-sider) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(page-home-sider) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bddlvhab-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bddlvhab-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bddlvhab-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bddlvhab-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bddlvhab-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bddlvhab-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bddlvhab-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bddlvhab-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-yztbsuuz-3"] { view-transition-name: root; }@layer astro { ::view-transition-old(root) { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(root) { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(root) { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(root) { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-yztbsuuz-3"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-yztbsuuz-3"] { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-yztbsuuz-3"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-yztbsuuz-3"] { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-yztbsuuz-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-yztbsuuz-3"] { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-yztbsuuz-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-yztbsuuz-3"] { 
+	animation-duration: 320ms;
+	animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-bddlvhab-4"] { view-transition-name: page-home-sider-drawer; }@layer astro { ::view-transition-old(page-home-sider-drawer) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(page-home-sider-drawer) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(page-home-sider-drawer) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(page-home-sider-drawer) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bddlvhab-4"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bddlvhab-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bddlvhab-4"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bddlvhab-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-bddlvhab-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-bddlvhab-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-bddlvhab-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-bddlvhab-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head> <body>  <div class="flex min-h-screen flex-col text-black dark:text-white"> <div id="site-header" class="shadow-text fixed tablet:backdrop-blur inset-x-0 top-0 z-30 gap-4 py-2.5 text-white select-none tablet:py-2 tablet:pl-3 tablet:pr-0 overflow-visible"> <div class="header-inner mx-auto tablet:w-full px-6 tablet:pl-0 tablet:pr-3 max-w-7xl"> <div class="header-capsule" aria-hidden="true"></div> <div class="header-content tablet:grid tablet:grid-cols-[minmax(3rem,1fr)_auto_1fr] tablet:gap-x-3 flex items-center justify-between"> <!-- Desktop: Always show logo --> <a data-astro-transition-persist="page-header-avatar" class="site-logo tablet:hidden -my-4 mr-4 flex cursor-pointer items-center justify-center gap-1 whitespace-nowrap" href="/" target="_self" title="Birdy" aria-label="Birdy"> <p class="logo-text">Birdy</p> </a> <!-- Mobile: MobilePostHeader (shows heading on post pages, logo otherwise) --> <div class="tablet:col-start-2 tablet:flex hidden items-center justify-center"> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var n=(a,t)=>{let i=async()=>{await(await a())()};if(t.value){let e=matchMedia(t.value);e.matches?i():e.addEventListener("change",i,{once:!0})}};(self.Astro||(self.Astro={})).media=n;window.dispatchEvent(new Event("astro:media"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="2fmLYa" prefix="r23" component-url="/_astro/index.Dj9aNhZe.js" component-export="MobilePostHeader" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;isPostPage&quot;:[0,true],&quot;enableNumbering&quot;:[0,true],&quot;logoElement&quot;:[0,&quot;text&quot;],&quot;logoText&quot;:[0,&quot;Birdy&quot;],&quot;logoSrc&quot;:[0,&quot;/_astro/logo.OhVfzb_E.svg&quot;],&quot;locale&quot;:[0,&quot;zh&quot;]}" ssr client="media" opts="{&quot;name&quot;:&quot;MobilePostHeader&quot;,&quot;value&quot;:&quot;(max-width: 992px)&quot;}" await-children><a href="/" class="flex items-center gap-1"><span class="logo-text">Birdy</span></a><!--astro:end--></astro-island> </div> <script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><astro-island uid="QUhhh" prefix="r16" component-url="/_astro/Navigator.BsC5UfQr.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;currentPath&quot;:[0,&quot;/post/184dbe6a/&quot;],&quot;locale&quot;:[0,&quot;zh&quot;],&quot;data-astro-transition-persist&quot;:[0,&quot;site-nav&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;Navigator&quot;,&quot;value&quot;:true}" data-astro-transition-persist="site-nav" await-children><div class="tablet:col-start-3 flex grow tablet:grow-0 items-center tablet:justify-self-end"><nav class="relative isolate flex tablet:hidden grow items-center"><span aria-hidden="true" class="nav-indicator"></span><a href="/" aria-label="首页" data-glide-key="nav:首页" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>首页</a><button type="button" class="relative inline-flex h-10 items-center py-2 pr-5 pl-3 text-base tracking-wider" aria-expanded="false" aria-haspopup="true" aria-label="文章菜单" data-glide-key="nav:文章"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>文章<span></span></button><a href="/friends" aria-label="友链" data-glide-key="nav:友链" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>友链</a><a href="/about" aria-label="关于" data-glide-key="nav:关于" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>关于</a><a href="/books" aria-label="藏书阁" data-glide-key="nav:藏书阁" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>藏书阁</a><a href="/essay" aria-label="个人随想录" data-glide-key="nav:个人随想录" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>个人随想录</a><a href="/bangumi" aria-label="追番" data-glide-key="nav:/bangumi" class="relative flex items-center px-3 py-2 text-base tracking-wider"><span class="mr-1.5 inline-flex h-4 w-4 shrink-0 items-center justify-center"><span></span></span>追番</a></nav><div class="ml-auto flex items-center gap-2"><button type="button" class="size-10 flex-center cursor-pointer rounded-full transition-[background-color,scale] duration-200 ease-out-quart hover:bg-current/15 active:scale-90" aria-label="搜索"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-7"><title>Search</title><path d="M18.03 16.62 22.31 20.9 20.9 22.31 16.62 18.03A8.96 8.96 0 0 1 11 20a9 9 0 1 1 9-9 8.96 8.96 0 0 1-1.97 5.62Zm-2.01-.75A7 7 0 1 0 11 18a6.98 6.98 0 0 0 4.87-1.98l.15-.15Z"></path></svg></button><div class="tablet:hidden flex-center"></div><button class="theme-toggle size-10 flex-center cursor-pointer rounded-full transition-[background-color,scale] duration-200 ease-out-quart hover:bg-current/15 active:scale-90" aria-label="切换主题" title="切换主题" type="button"><span class="toggle block scale-80"><span class="toggle-indicator block"></span></span></button></div></div><!--astro:end--></astro-island> </div> </div>   </div> <!-- 移动端菜单按钮 --> <astro-island uid="Z1jAhGQ" prefix="r24" component-url="/_astro/MenuIcon.C_GlNnPD.js" component-export="MenuIcon" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;locale&quot;:[0,&quot;zh&quot;],&quot;className&quot;:[0,&quot;tablet:flex fixed top-0 left-3 z-52 hidden h-14 transition-transform&quot;],&quot;id&quot;:[0,&quot;mobile-menu-container&quot;]}" ssr client="media" opts="{&quot;name&quot;:&quot;MenuIcon&quot;,&quot;value&quot;:&quot;(max-width: 992px)&quot;}" await-children><div class="flex-center tablet:flex fixed top-0 left-3 z-52 hidden h-14 transition-transform" id="mobile-menu-container" style="view-transition-name:home-menu-icon"><button class="size-10 flex-center cursor-pointer select-none rounded-full bg-white/20 text-shoka" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-drawer" type="button" style="view-transition-name:menu-icon"><svg xmlns="http://www.w3.org/2000/svg" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g opacity="1" style="transform:none;transform-origin:50% 25% 0;transform-box:fill-box"><line x1="3" y1="6" x2="21" y2="6"></line></g><g opacity="1" style="transform:none;transform-origin:50% 50% 0;transform-box:fill-box"><line x1="3" y1="12" x2="21" y2="12"></line></g><g opacity="1" style="transform:none;transform-origin:50% 75% 0;transform-box:fill-box"><line x1="3" y1="18" x2="21" y2="18"></line></g></svg></button></div><!--astro:end--></astro-island> <main class="relative flex grow flex-col gap-4">   <div class="flex flex-col" data-astro-cid-dpcd33eq> <div class="cover-hero relative z-0 flex overflow-hidden h-[60svh] max-h-200"> <div class="cover-scrim absolute inset-0 h-full"></div> <sakura-petals class="pointer-events-none absolute inset-0" aria-hidden="true" data-astro-transition-persist="cover-petals" data-astro-cid-tqymcxqa="true"> <canvas class="block h-full w-full" data-astro-cid-tqymcxqa></canvas> </sakura-petals> <script type="module" src="/_astro/SakuraPetals.astro_astro_type_script_index_0_lang.C_LxaLTd.js"></script> <div class="cover-copy absolute inset-0 flex flex-col items-center justify-center px-5 text-white bottom-[8svh]">  <h1 data-astro-transition-scope="astro-mgb5dqnm-1" class="motion-rise shadow-text word-break text-4.5xl text-center font-bold md:text-2xl max-w-7xl flex flex-wrap items-center justify-center gap-3" data-morph="post-title-184dbe6a"> VsCode | 修改首页启动页 Logo  </h1> <p class="motion-rise mt-3 flex flex-wrap items-center justify-center gap-4 md:text-xs" style="--i: 1"> <span class="flex items-center gap-1"> <svg width="0.88em" height="1em" data-icon="fa6-solid:calendar-days">   <symbol id="ai:fa6-solid:calendar-days" viewBox="0 0 448 512"><path fill="currentColor" d="M128 0c17.7 0 32 14.3 32 32v32h128V32c0-17.7 14.3-32 32-32s32 14.3 32 32v32h48c26.5 0 48 21.5 48 48v48H0v-48c0-26.5 21.5-48 48-48h48V32c0-17.7 14.3-32 32-32M0 192h448v272c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16m128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16h-32c-8.8 0-16 7.2-16 16m144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zM64 400v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16m144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zm112 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16h-32c-8.8 0-16 7.2-16 16"/></symbol><use href="#ai:fa6-solid:calendar-days"></use>  </svg> 发布于 2024-05-03 21:11 </span>  <span class="flex items-center gap-1"> <svg width="1em" height="1em" data-icon="fa6-solid:pen-nib">   <symbol id="ai:fa6-solid:pen-nib" viewBox="0 0 512 512"><path fill="currentColor" d="m368.4 18.3l-55.7 55.8l125.2 125.2l55.7-55.7c21.9-21.9 21.9-57.3 0-79.2l-46-46.1c-21.9-21.9-57.3-21.9-79.2 0M288 94.6l-9.2 2.8l-144.1 43.2c-19.9 6-35.7 21.2-42.3 41L3.8 445.8c-3.8 11.3-1 23.9 7.3 32.4l153.6-153.5c-3-6.3-4.7-13.3-4.7-20.7c0-26.5 21.5-48 48-48s48 21.5 48 48s-21.5 48-48 48c-7.4 0-14.4-1.7-20.7-4.7L33.7 500.9c8.6 8.3 21.1 11.2 32.4 7.3l264.3-88.6c19.7-6.6 35-22.4 41-42.3l43.2-144.1l2.7-9.2z"/></symbol><use href="#ai:fa6-solid:pen-nib"></use>  </svg> 273 字 </span> <span class="flex items-center gap-1"> <svg width="1em" height="1em" data-icon="fa6-solid:clock">   <symbol id="ai:fa6-solid:clock" viewBox="0 0 512 512"><path fill="currentColor" d="M256 0a256 256 0 1 1 0 512a256 256 0 1 1 0-512m-24 120v136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24"/></symbol><use href="#ai:fa6-solid:clock"></use>  </svg> 2 min read </span>  <span class="colophon-meta" data-tone="muted"> <button type="button" class="colophon-meta-trigger" popovertarget="colophon-pop-handwritten" style="anchor-name: --colophon-0" data-colophon-trigger> <svg width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" data-icon="ri:quill-pen-line">   <use href="#ai:ri:quill-pen-line"></use>  </svg> 手写 </button> <span popover id="colophon-pop-handwritten" class="colophon-pop" style="position-anchor: --colophon-0"> <span class="colophon-pop-title"> <svg width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" data-icon="ri:quill-pen-line">   <use href="#ai:ri:quill-pen-line"></use>  </svg> 手写 </span> <span class="colophon-pop-text">每个字都是我自己敲的。</span>  </span> </span> <script type="module">function e(e,t){let n=e.getBoundingClientRect(),r=t.offsetWidth,i=Math.min(Math.max(n.left+n.width/2-r/2,8),window.innerWidth-r-8),a=n.bottom+8,o=a+t.offsetHeight>window.innerHeight?n.top-8-t.offsetHeight:a;Object.assign(t.style,{inset:`auto`,margin:`0`,left:`${i}px`,top:`${Math.max(o,8)}px`})}function t(){let t=CSS.supports(`anchor-name`,`--colophon`);document.querySelectorAll(`[data-colophon-trigger]:not([data-colophon-ready])`).forEach(n=>{let r=document.getElementById(n.getAttribute(`popovertarget`)??``);if(!r)return;n.dataset.colophonReady=``;let i=!1,a,o=()=>r.matches(`:popover-open`),s=()=>{window.clearTimeout(a),a=window.setTimeout(()=>{o()||(i=!0,r.showPopover())},80)},c=()=>{window.clearTimeout(a),i&&(a=window.setTimeout(()=>{i&&o()&&r.hidePopover()},140))};n.addEventListener(`pointerenter`,e=>e.pointerType===`mouse`&&s()),n.addEventListener(`pointerleave`,e=>e.pointerType===`mouse`&&c()),r.addEventListener(`pointerenter`,()=>window.clearTimeout(a)),r.addEventListener(`pointerleave`,e=>e.pointerType===`mouse`&&c()),n.addEventListener(`focus`,()=>n.matches(`:focus-visible`)&&s()),n.addEventListener(`blur`,c),n.addEventListener(`click`,e=>{window.clearTimeout(a),o()&&i&&(e.preventDefault(),i=!1)}),r.addEventListener(`toggle`,a=>{if(a.newState===`closed`){i=!1;return}t||e(n,r)})})}document.readyState!==`loading`&&t(),document.addEventListener(`astro:page-load`,t);</script> </p>  </div> <div data-astro-transition-persist="page-cover-banner" class="relative -z-10 h-full min-h-60 w-full" id="banner-box" style="background-image:linear-gradient(135deg, #c9b0b2 0%, #c8afba 50%, #d9c5b8 100%)"> <picture class="contents"> <source media="(max-width: 440px) and (max-aspect-ratio: 8/15)" srcset="/_astro/site_header_1920.CehYq5rb_Z1CDerY.avif 1x, /_astro/site_header_1920.CehYq5rb_Z1sdi9w.avif 2x, /_astro/site_header_1920.CehYq5rb_Z2bRfwl.avif 3x" type="image/avif"> <source media="(max-width: 440px) and (max-aspect-ratio: 8/15)" srcset="/_astro/site_header_1920.CehYq5rb_Z1kdrVb.webp 1x, /_astro/site_header_1920.CehYq5rb_Z19MvCI.webp 2x, /_astro/site_header_1920.CehYq5rb_Z1O5P9E.webp 3x" type="image/webp"> <source srcset="/_astro/site_header_1920.CehYq5rb_XKdbb.avif 400w, /_astro/site_header_1920.CehYq5rb_OFrgK.avif 800w, /_astro/site_header_1920.CehYq5rb_1yiU4H.avif 1200w, /_astro/site_header_1920.CehYq5rb_Z210vFN.avif 1600w" sizes="100vw" type="image/avif"> <img src="/_astro/site_header_1920.CehYq5rb_Z1De6j7.webp" srcset="/_astro/site_header_1920.CehYq5rb_as4Hd.webp 400w, /_astro/site_header_1920.CehYq5rb_1niMM.webp 800w, /_astro/site_header_1920.CehYq5rb_1V5kro.webp 1200w, /_astro/site_header_1920.CehYq5rb_Z1De6j7.webp 1600w" class="h-full w-full object-cover" sizes="100vw" loading="eager" fetchpriority="high" decoding="async" alt width="1600" height="896"> </picture> </div> <div class="wave-wrap"><svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true"><defs><path id="gentle-wave" d="m -160,44.4 c 30,0 58,-18 87.7,-18 30.3,0 58.3,18 87.3,18 30,0 58,-18 88,-18 30,0 58,18 88,18 l 0,34.5 -351,0 z"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="50" y="0" fill="rgba(255, 255, 255, 0.48)"></use><use xlink:href="#gentle-wave" x="50" y="3" fill="rgba(255, 255, 255, 0.78)"></use><use xlink:href="#gentle-wave" x="50" y="6" fill="rgba(255, 255, 255, 0.8)"></use></g></svg></div> </div> <script type="module" src="/_astro/Cover.astro_astro_type_script_index_0_lang.DJ_nulJv.js"></script> <div class="two-column-content mx-auto md:mx-0 flex w-full items-start justify-center md:w-full max-w-7xl" data-astro-cid-dpcd33eq> <div data-astro-transition-scope="astro-bddlvhab-2" class="page-home-sider sider-column sticky self-start flex w-64 shrink-0 flex-col items-stretch tablet:hidden px-3 pb-4" data-astro-cid-lo6vnqzn> <div data-sider-segmented class="shrink-0 pt-3 pb-2" data-astro-cid-lo6vnqzn> <script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).only=e;window.dispatchEvent(new Event("astro:only"));})();</script><astro-island uid="1UUEK8" component-url="/_astro/HomeSiderSegmented.DR41W68Q.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;className&quot;:[0,&quot;flex w-full justify-between text-sm/6&quot;],&quot;itemClass&quot;:[0,&quot;grow&quot;],&quot;defaultValue&quot;:[0,&quot;directory&quot;],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="only" opts="{&quot;name&quot;:&quot;HomeSiderSegmented&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> </div> <script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script type="module">document.addEventListener(`click`,e=>{let t=e.target?.closest?.(`[data-collapse-trigger]`);t&&t.setAttribute(`aria-expanded`,String(t.getAttribute(`aria-expanded`)!==`true`))});function e(e){return e>=5&&e<12?`greetMorning`:e>=12&&e<18?`greetAfternoon`:e>=18&&e<23?`greetEvening`:`greetNight`}document.addEventListener(`pointerover`,t=>{let n=t.target?.closest?.(`.home-avatar`),r=n?.querySelector(`.home-greeting`);!n||!r||n.contains(t.relatedTarget)||(r.textContent=n.dataset[e(new Date().getHours())]??``)});</script><sider-content class="flex-1 overflow-x-hidden overflow-y-auto overscroll-contain" data-type="post" data-default-type="directory" data-astro-cid-lo6vnqzn="true"> <div slot="info" class="sider-slot" data-slot-type="info" data-astro-cid-lo6vnqzn> <div class="home-info" data-variant="sider" data-home-info-container> <div class="home-profile" data-home-profile> <div class="home-identity"> <div class="home-avatar" data-greet-morning="早上好呀" data-greet-afternoon="下午好呀" data-greet-evening="晚上好呀" data-greet-night="夜深了，早点休息"> <img sizes="128px" width="128" height="128" loading="lazy" decoding="async" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2.jpg" alt="Birdy avatar">  <span class="home-greeting" aria-hidden="true"></span> </div> <div class="home-identity-text"> <p class="home-name">Birdy</p> <p class="home-description" title="一名什么都不会的蒟蒻">一名什么都不会的蒟蒻</p> <!-- TODO: use CSS squircle corner-shape replace the rounded-xl border-radius with a squircle corner-shape (https://www.squircle.style/) --> <div class="home-social flex flex-wrap gap-1" style="--social-columns: 2" data-astro-cid-qizw26vg> <div data-astro-cid-qizw26vg> <a class="social-link flex-center group relative isolate size-9 overflow-hidden rounded-xl transition-colors duration-300" style="--link-color: #191717" data-platform="github" href="https://github.com/zhangbird050801" title="Github" data-tooltip-interactive="false" data-tooltip-placement="top" aria-label="Github" target="_blank" data-astro-cid-qizw26vg> <svg width="1em" height="1em" class="inline-block size-5" data-astro-cid-qizw26vg="true" data-icon="ri:github-fill">   <symbol id="ai:ri:github-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M12.001 2c-5.525 0-10 4.475-10 10a9.99 9.99 0 0 0 6.837 9.488c.5.087.688-.213.688-.476c0-.237-.013-1.024-.013-1.862c-2.512.463-3.162-.612-3.362-1.175c-.113-.288-.6-1.175-1.025-1.413c-.35-.187-.85-.65-.013-.662c.788-.013 1.35.725 1.538 1.025c.9 1.512 2.337 1.087 2.912.825c.088-.65.35-1.087.638-1.337c-2.225-.25-4.55-1.113-4.55-4.938c0-1.088.387-1.987 1.025-2.687c-.1-.25-.45-1.275.1-2.65c0 0 .837-.263 2.75 1.024a9.3 9.3 0 0 1 2.5-.337c.85 0 1.7.112 2.5.337c1.913-1.3 2.75-1.024 2.75-1.024c.55 1.375.2 2.4.1 2.65c.637.7 1.025 1.587 1.025 2.687c0 3.838-2.337 4.688-4.562 4.938c.362.312.675.912.675 1.85c0 1.337-.013 2.412-.013 2.75c0 .262.188.574.688.474A10.02 10.02 0 0 0 22 12c0-5.525-4.475-10-10-10"/></symbol><use href="#ai:ri:github-fill"></use>  </svg> <span class="absolute inset-0 -z-10 -translate-x-full translate-y-full rounded-xl transition-transform duration-300 group-hover:translate-x-0 group-hover:translate-y-0" data-astro-cid-qizw26vg></span> </a> </div><div data-astro-cid-qizw26vg> <a class="social-link flex-center group relative isolate size-9 overflow-hidden rounded-xl transition-colors duration-300" style="--link-color: #ff6600" data-platform="rss" href="/rss.xml" title="Rss" data-tooltip-interactive="false" data-tooltip-placement="top" aria-label="Rss" target="_blank" data-astro-cid-qizw26vg> <svg width="1em" height="1em" class="inline-block size-5" data-astro-cid-qizw26vg="true" data-icon="ri:rss-line">   <symbol id="ai:ri:rss-line" viewBox="0 0 24 24"><path fill="currentColor" d="M3 17a4 4 0 0 1 4 4H3zm0-7c6.075 0 11 4.925 11 11h-2a9 9 0 0 0-9-9zm0-7c9.941 0 18 8.059 18 18h-2c0-8.837-7.163-16-16-16z"/></symbol><use href="#ai:ri:rss-line"></use>  </svg> <span class="absolute inset-0 -z-10 -translate-x-full translate-y-full rounded-xl transition-transform duration-300 group-hover:translate-x-0 group-hover:translate-y-0" data-astro-cid-qizw26vg></span> </a> </div> </div> </div> </div> <div class="home-stats"> <a href="/" class="home-stat"> <span class="home-stat-count">33</span> <span class="home-stat-label">文章</span> </a><a href="/categories" class="home-stat"> <span class="home-stat-count">18</span> <span class="home-stat-label">分类</span> </a><a href="/tags" class="home-stat"> <span class="home-stat-count">45</span> <span class="home-stat-label">标签</span> </a> </div> </div> <nav class="home-nav" data-home-nav aria-label="导航菜单"> <a href="/" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:home-heart-fill">   <symbol id="ai:ri:home-heart-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M20 20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9H1l10.327-9.388a1 1 0 0 1 1.346 0L23 11h-3zm-8-3l3.359-3.359a2.25 2.25 0 0 0-3.182-3.182l-.177.177l-.177-.177a2.25 2.25 0 0 0-3.182 3.182z"/></symbol><use href="#ai:ri:home-heart-fill"></use>  </svg> <span class="home-nav-label">首页</span> </a><div class="home-nav-group" data-collapsible> <button class="home-nav-row" data-collapse-trigger aria-expanded="false" aria-label="文章菜单" type="button"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:quill-pen-ai-fill">   <symbol id="ai:ri:quill-pen-ai-fill" viewBox="0 0 24 24"><path fill="currentColor" d="m4.713 7.128l-.246.566a.506.506 0 0 1-.934 0l-.246-.566a4.36 4.36 0 0 0-2.22-2.25l-.759-.339a.53.53 0 0 1 0-.963l.717-.319A4.37 4.37 0 0 0 3.276.931L3.53.32a.506.506 0 0 1 .942 0l.253.61a4.37 4.37 0 0 0 2.25 2.327l.718.32a.53.53 0 0 1 0 .962l-.76.338a4.36 4.36 0 0 0-2.219 2.251m-1.65 14.485C4.09 15.422 6.312 1.997 21 1.997c-1.496 3-2.5 4.5-3.5 5.5l-1 1l1.5 1c-1 3-4 6.5-8 7q-4.003.5-5.002 5.5H3z"/></symbol><use href="#ai:ri:quill-pen-ai-fill"></use>  </svg> <span class="home-nav-label">文章</span> <svg width="1em" height="1em" class="home-nav-chevron" data-icon="ri:arrow-down-s-line">   <symbol id="ai:ri:arrow-down-s-line" viewBox="0 0 24 24"><path fill="currentColor" d="m12 13.171l4.95-4.95l1.414 1.415L12 16L5.636 9.636L7.05 8.222z"/></symbol><use href="#ai:ri:arrow-down-s-line"></use>  </svg> </button> <div class="home-nav-collapse"> <div class="home-nav-children"> <a href="/categories" class="home-nav-child"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:grid-fill">   <symbol id="ai:ri:grid-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M14 10v4h-4v-4zm2 0h5v4h-5zm-2 11h-4v-5h4zm2 0v-5h5v4a1 1 0 0 1-1 1zM14 3v5h-4V3zm2 0h4a1 1 0 0 1 1 1v4h-5zm-8 7v4H3v-4zm0 11H4a1 1 0 0 1-1-1v-4h5zM8 3v5H3V4a1 1 0 0 1 1-1z"/></symbol><use href="#ai:ri:grid-fill"></use>  </svg> <span class="home-nav-label">分类</span> </a><a href="/tags" class="home-nav-child"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="fa6-solid:tags">   <symbol id="ai:fa6-solid:tags" viewBox="0 0 512 512"><path fill="currentColor" d="m345 39.1l127.8 129.3c52.4 53 52.4 138.2 0 191.2l-112 113.3c-9.3 9.4-24.5 9.5-33.9.2s-9.5-24.5-.2-33.9l111.9-113.3c33.9-34.3 33.9-89.4 0-123.7L310.9 72.9c-9.3-9.4-9.2-24.6.2-33.9s24.6-9.2 33.9.2zM0 229.5V80c0-26.5 21.5-48 48-48h149.5c17 0 33.3 6.7 45.3 18.7l168 168c25 25 25 65.5 0 90.5L277.3 442.7c-25 25-65.5 25-90.5 0l-168-168C6.7 262.7 0 246.5 0 229.5M144 144a32 32 0 1 0-64 0a32 32 0 1 0 64 0"/></symbol><use href="#ai:fa6-solid:tags"></use>  </svg> <span class="home-nav-label">标签</span> </a><a href="/archives" class="home-nav-child"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:archive-2-fill">   <symbol id="ai:ri:archive-2-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M22 20V7l-2-4H4L2 7.004V20a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1M5.236 5h13.528l1 2H4.237zM9 11h6v2H9z"/></symbol><use href="#ai:ri:archive-2-fill"></use>  </svg> <span class="home-nav-label">归档</span> </a> </div> </div> </div><a href="/friends" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:links-line">   <symbol id="ai:ri:links-line" viewBox="0 0 24 24"><path fill="currentColor" d="m13.06 8.111l1.415 1.414a7 7 0 0 1 0 9.9l-.354.353a7 7 0 1 1-9.9-9.9l1.415 1.415a5 5 0 1 0 7.071 7.071l.354-.354a5 5 0 0 0 0-7.07l-1.415-1.415zm6.718 6.01l-1.414-1.414a5 5 0 0 0-7.071-7.07l-.354.353a5 5 0 0 0 0 7.07l1.415 1.415l-1.415 1.414l-1.414-1.414a7 7 0 0 1 0-9.9l.354-.353a7 7 0 1 1 9.9 9.9"/></symbol><use href="#ai:ri:links-line"></use>  </svg> <span class="home-nav-label">友链</span> </a><a href="/about" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="fa6-regular:circle-user">   <symbol id="ai:fa6-regular:circle-user" viewBox="0 0 512 512"><path fill="currentColor" d="M406.5 399.6c-19.1-46.7-65-79.6-118.5-79.6h-64c-53.5 0-99.4 32.9-118.5 79.6C69.9 362.2 48 311.7 48 256c0-114.9 93.1-208 208-208s208 93.1 208 208c0 55.7-21.9 106.2-57.5 143.6m-40.1 32.7c-32 20.1-69.8 31.7-110.4 31.7s-78.4-11.6-110.5-31.7c7.3-36.7 39.7-64.3 78.5-64.3h64c38.8 0 71.2 27.6 78.5 64.3zM256 512a256 256 0 1 0 0-512a256 256 0 1 0 0 512m0-272a40 40 0 1 1 0-80a40 40 0 1 1 0 80m-88-40a88 88 0 1 0 176 0a88 88 0 1 0-176 0"/></symbol><use href="#ai:fa6-regular:circle-user"></use>  </svg> <span class="home-nav-label">关于</span> </a><a href="/books" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:book-line">   <symbol id="ai:ri:book-line" viewBox="0 0 24 24"><path fill="currentColor" d="M3 18.5V5a3 3 0 0 1 3-3h14a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5A3.5 3.5 0 0 1 3 18.5M19 20v-3H6.5a1.5 1.5 0 0 0 0 3zM5 15.337A3.5 3.5 0 0 1 6.5 15H19V4H6a1 1 0 0 0-1 1z"/></symbol><use href="#ai:ri:book-line"></use>  </svg> <span class="home-nav-label">藏书阁</span> </a><a href="/essay" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:quill-pen-line">   <symbol id="ai:ri:quill-pen-line" viewBox="0 0 24 24"><path fill="currentColor" d="M6.94 14.033a30 30 0 0 0-.606 1.783c.96-.697 2.101-1.14 3.418-1.304c2.513-.314 4.746-1.973 5.876-4.058l-1.456-1.455l1.413-1.415l1-1.002c.43-.429.915-1.224 1.428-2.367c-5.593.867-9.018 4.291-11.074 9.818M17 8.997l1 1c-1 3-4 6-8 6.5q-4.003.5-5.002 5.5H3c1-6 3-20 18-20q-1.5 4.496-2.997 5.997z"/></symbol><use href="#ai:ri:quill-pen-line"></use>  </svg> <span class="home-nav-label">个人随想录</span> </a><a href="/bangumi" class="home-nav-row"> <svg width="1em" height="1em" class="home-nav-icon" data-icon="ri:bilibili-fill">   <symbol id="ai:ri:bilibili-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M18.223 3.086a1.25 1.25 0 0 1 0 1.768L17.08 5.996h1.17A3.75 3.75 0 0 1 22 9.747v7.5a3.75 3.75 0 0 1-3.75 3.75H5.75A3.75 3.75 0 0 1 2 17.247v-7.5a3.75 3.75 0 0 1 3.75-3.75h1.166L5.775 4.855a1.25 1.25 0 0 1 1.767-1.768l2.652 2.652q.119.119.198.257h3.213q.08-.14.199-.258l2.651-2.652a1.25 1.25 0 0 1 1.768 0m.027 5.42H5.75a1.25 1.25 0 0 0-1.247 1.157l-.003.094v7.5c0 .659.51 1.198 1.157 1.246l.093.004h12.5a1.25 1.25 0 0 0 1.247-1.157l.003-.093v-7.5c0-.69-.56-1.25-1.25-1.25m-10 2.5c.69 0 1.25.56 1.25 1.25v1.25a1.25 1.25 0 1 1-2.5 0v-1.25c0-.69.56-1.25 1.25-1.25m7.5 0c.69 0 1.25.56 1.25 1.25v1.25a1.25 1.25 0 1 1-2.5 0v-1.25c0-.69.56-1.25 1.25-1.25"/></symbol><use href="#ai:ri:bilibili-fill"></use>  </svg> <span class="home-nav-label">追番</span> </a> </nav> </div>  </div> <div slot="directory" class="sider-slot overflow-hidden h-full" data-slot-type="directory" data-astro-cid-lo6vnqzn> <astro-island uid="ZeAI3X" prefix="r14" component-url="/_astro/index.CVZKFCzQ.js" component-export="TableOfContents" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;enableNumbering&quot;:[0,true],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="media" opts="{&quot;name&quot;:&quot;TableOfContents&quot;,&quot;value&quot;:&quot;(min-width: 993px)&quot;}" await-children><div class="min-h-24" aria-hidden="true"></div><!--astro:end--></astro-island> </div> <div slot="series" class="sider-slot" data-slot-type="series" data-astro-cid-lo6vnqzn> <astro-island uid="1mTvjI" prefix="r15" component-url="/_astro/SeriesPostList.DX45mQzp.js" component-export="SeriesPostList" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;posts&quot;:[1,[[0,{&quot;slug&quot;:[0,&quot;184dbe6a&quot;],&quot;link&quot;:[0,&quot;184dbe6a&quot;],&quot;title&quot;:[0,&quot;VsCode | 修改首页启动页 Logo&quot;]}]]],&quot;currentPostSlug&quot;:[0,&quot;184dbe6a&quot;],&quot;locale&quot;:[0,&quot;zh&quot;],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SeriesPostList&quot;,&quot;value&quot;:true}" await-children><div class="series-thread" data-series-list="true"><a href="/post/184dbe6a" class="series-thread-item" aria-current="page"><span class="series-thread-bead" aria-hidden="true"></span><span class="series-thread-title">VsCode | 修改首页启动页 Logo</span></a></div><!--astro:end--></astro-island> </div> </sider-content> <!-- 内联脚本：在 DOM 解析后立即隐藏不需要的内容，避免闪烁（桌面与抽屉各一份，只处理自己所在的侧栏） --> <script data-astro-rerun>
+    (function () {
+      const container = document.currentScript?.parentElement?.querySelector('sider-content');
+      if (!container) return;
+
+      const defaultType = container.getAttribute('data-default-type') || 'info';
+      const slots = container.querySelectorAll('.sider-slot');
+
+      slots.forEach((slot) => {
+        const slotType = slot.getAttribute('data-slot-type');
+        if (slotType !== defaultType) {
+          slot.classList.add('hidden');
+        }
+      });
+    })();
+  </script> <script type="module" src="/_astro/SeriesProgress.astro_astro_type_script_index_0_lang.CCplQn6U.js"></script> </div> <script type="module" src="/_astro/HomeSider.astro_astro_type_script_index_0_lang.DpRdD_wA.js"></script> <div class="flex min-w-0 grow flex-col gap-8 md:w-full" data-astro-cid-dpcd33eq>    <div class="shadow-box bg-gradient-start flex min-w-0 w-full max-w-full flex-col gap-2 overflow-x-clip px-10 py-8 tablet:px-6 tablet:pt-6 tablet:pb-2"> <!-- Breadcrumb Navigation --> <nav class="text-muted-foreground flex items-center justify-between gap-2 text-sm"> <div class="flex items-center gap-2"> <div class="flex items-center gap-1"> <!-- Home Icon and Link --> <svg width="1.13em" height="1em" class="h-4 w-4" data-icon="fa6-solid:house-chimney">   <symbol id="ai:fa6-solid:house-chimney" viewBox="0 0 576 512"><path fill="currentColor" d="M543.8 287.6c17 0 32-14 32-32.1c1-9-3-17-11-24L512 185V64c0-17.7-14.3-32-32-32h-32c-17.7 0-32 14.3-32 32v36.7L309.5 7c-6-5-14-7-21-7s-15 1-22 8L10 231.5c-7 7-10 15-10 24c0 18 14 32.1 32 32.1h32v69.7c-.1.9-.1 1.8-.1 2.8v112c0 22.1 17.9 40 40 40h16c1.2 0 2.4-.1 3.6-.2c1.5.1 3 .2 4.5.2h55.9c22.1 0 40-17.9 40-40v-88c0-17.7 14.3-32 32-32h64c17.7 0 32 14.3 32 32v88c0 22.1 17.9 40 40 40h56.5c1.4 0 2.8 0 4.2-.1c1.1.1 2.2.1 3.3.1h16c22.1 0 40-17.9 40-40v-16.2c.3-2.6.5-5.3.5-8.1l-.7-160.2h32z"/></symbol><use href="#ai:fa6-solid:house-chimney"></use>  </svg> <a href="/" aria-label="首页"> <span class="hover:text-blue transition-colors duration-300">首页</span> </a> </div> <!-- Category Breadcrumbs -->  <svg width="1em" height="1em" class="text-muted-foreground/60 h-4 w-4" data-icon="ri:arrow-right-s-line">   <symbol id="ai:ri:arrow-right-s-line" viewBox="0 0 24 24"><path fill="currentColor" d="m13.172 12l-4.95-4.95l1.414-1.413L16 12l-6.364 6.364l-1.414-1.415z"/></symbol><use href="#ai:ri:arrow-right-s-line"></use>  </svg> <a href="/categories/" class="hover:text-blue transition-colors duration-300 text-primary bg-primary/10 hover:text-primary hover:bg-primary/20 rounded-full px-2.5 py-1" aria-label="前往VsCode分类"> VsCode </a>  </div> <astro-island uid="1Sqd7c" prefix="r3" component-url="/_astro/PostMarkdownActions.DvcxAP4l.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;locale&quot;:[0,&quot;zh&quot;],&quot;sourcePath&quot;:[0,&quot;/post/184dbe6a.md&quot;],&quot;filename&quot;:[0,&quot;184dbe6a.md&quot;],&quot;copy&quot;:[0,true],&quot;download&quot;:[0,true],&quot;editorHref&quot;:[0],&quot;localEditors&quot;:[1,[]]}" ssr client="idle" opts="{&quot;name&quot;:&quot;PostMarkdownActions&quot;,&quot;value&quot;:true}" await-children><div class="flex shrink-0 items-center"><div class="flex items-stretch rounded-full bg-primary/10 text-primary"><button type="button" aria-busy="false" aria-label="复制 Markdown" title="复制 Markdown" class="flex items-center gap-1 px-2.5 py-1 transition-colors duration-200 hover:bg-primary/20 outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-primary/50 rounded-l-full"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" aria-hidden="true" class="size-3.5 shrink-0" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"></path></svg><span class="hidden sm:inline">复制 Markdown</span></button><button type="button" aria-label="更多 Markdown 操作" title="更多 Markdown 操作" class="flex items-center gap-1 py-1 transition-colors duration-200 hover:bg-primary/20 outline-none focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-primary/50 rounded-r-full border-primary/20 border-l px-1.5 data-[state=open]:bg-primary/20" id="radix-_r3R_9_" aria-haspopup="menu" aria-expanded="false" data-state="closed"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" aria-hidden="true" class="size-3.5 shrink-0" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"></path></svg></button></div><span class="sr-only" aria-live="polite"></span></div><!--astro:end--></astro-island> </nav>   <script>(()=>{var a=(s,i,o)=>{let r=async()=>{await(await s())()},t=typeof i.value=="object"?i.value:void 0,c={rootMargin:t==null?void 0:t.rootMargin},n=new IntersectionObserver(e=>{for(let l of e)if(l.isIntersecting){n.disconnect(),r();break}},c);for(let e of o.children)n.observe(e)};(self.Astro||(self.Astro={})).visible=a;window.dispatchEvent(new Event("astro:visible"));})();</script><astro-island uid="Z1N8z2P" prefix="r4" component-url="/_astro/SummaryPanel.BSugTrLV.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;summary&quot;:[0,&quot;修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo&quot;],&quot;source&quot;:[0,&quot;description&quot;],&quot;className&quot;:[0,&quot;mt-2&quot;],&quot;locale&quot;:[0,&quot;zh&quot;]}" ssr client="visible" opts="{&quot;name&quot;:&quot;SummaryPanel&quot;,&quot;value&quot;:true}" await-children><div class="overflow-hidden rounded-lg mt-2"><button type="button" class="flex w-full cursor-pointer items-center justify-between bg-foreground/5 px-4 py-3 transition-all duration-250 hover:bg-foreground/10 rounded-lg" aria-expanded="false" aria-controls="summary-panel-content"><div class="flex items-center gap-1.5 font-medium text-muted-foreground text-sm"><span class="transition-transform duration-300"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="size-4 text-primary" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M21 18H6C5.44772 18 5 18.4477 5 19C5 19.5523 5.44772 20 6 20H21V22H6C4.34315 22 3 20.6569 3 19V4C3 2.89543 3.89543 2 5 2H21V18ZM16 9V7H8V9H16Z"></path></svg></span>人工摘要</div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4 text-muted-foreground transition-transform duration-300" aria-hidden="true"><path d="M12 16L6 10H18L12 16Z"></path></svg></button><div id="summary-panel-content" class="grid transition-[grid-template-rows] duration-300 ease-out" style="grid-template-rows:0fr"><div class="overflow-hidden"><div class="rounded-b-lg bg-foreground/5 px-4 py-4 text-muted-foreground text-sm leading-relaxed"><span class="sr-only">修改 Visual Studio Code 首页启动页的自带 Logo，采用 ProgrammingVTuberLogos 项目中的 VsCode Logo</span><p aria-hidden="true"><span></span></p></div></div></div></div><!--astro:end--></astro-island> <article class="prose dark:prose-invert" data-pagefind-body> <div class="custom-content motion-reveal-lively" data-config="{&quot;addBlankTarget&quot;:true,&quot;smoothScroll&quot;:true,&quot;addHeadingLevel&quot;:true,&quot;enhanceCodeBlock&quot;:true,&quot;enableCodeCopy&quot;:true,&quot;enableCodeFullscreen&quot;:true,&quot;enableLinkEmbed&quot;:true,&quot;enableTweetEmbed&quot;:true,&quot;enableOGPreview&quot;:false,&quot;enableCodePenEmbed&quot;:true,&quot;previewCacheTime&quot;:30,&quot;lazyLoadEmbeds&quot;:true,&quot;postCardImagePosition&quot;:&quot;alternating&quot;,&quot;enableShokaContainers&quot;:true,&quot;enableShokaAttrs&quot;:true,&quot;enableShokaEffects&quot;:true,&quot;enableShokaSpoiler&quot;:true,&quot;enableShokaRuby&quot;:true,&quot;enableShokaHexoTags&quot;:true,&quot;enableMath&quot;:true,&quot;enableCodeMeta&quot;:true,&quot;enableQuiz&quot;:true,&quot;enableEncryptedBlock&quot;:true}" data-spoiler-reveal-label="点击显示隐藏内容"> <h2 id="参考视频">参考视频<a class="anchor-link" aria-label="Link to this section" href="#参考视频"><span class="icon icon-link"></span></a></h2>
+<p><a href="https://www.bilibili.com/video/BV1Yt421w7kS/?share_source=copy_web&#x26;vd_source=f5b55a19bbc981b8c6886f6d96d3b599">VSCode美化：自定义开屏图标以及背景</a></p>
+<h2 id="最终效果">最终效果：<a class="anchor-link" aria-label="Link to this section" href="#最终效果"><span class="icon icon-link"></span></a></h2>
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503202114.png" style="zoom:50%;">
+<h2 id="插件的安装">插件的安装<a class="anchor-link" aria-label="Link to this section" href="#插件的安装"><span class="icon icon-link"></span></a></h2>
+<p>先安装插件 Custom CSS and JS Loader
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210221.png" style="zoom:50%;"></p>
+<h3 id="插件配置">插件配置<a class="anchor-link" aria-label="Link to this section" href="#插件配置"><span class="icon icon-link"></span></a></h3>
+<p>Ctrl + Shift + P 输入
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210258.png" style="zoom:50%;">
+打开用户设置，在末尾添加</p>
+<div class="code-block-wrapper"><div class="code-block-wrapper-toolbar-mount"></div><pre class="astro-code astro-code-themes catppuccin-latte catppuccin-mocha" style="background-color:#eff1f5;--shiki-dark-bg:#1e1e2e;color:#4c4f69;--shiki-dark:#cdd6f4; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#40A02B;--shiki-dark:#A6E3A1">"vscode_custom_css.imports"</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">: </span><span style="color:#7C7F93;--shiki-dark:#9399B2">[</span><span style="color:#40A02B;--shiki-dark:#A6E3A1">""</span><span style="color:#7C7F93;--shiki-dark:#9399B2">]</span></span></code></pre></div>
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210455.png" style="zoom:50%;">
+<h2 id="下载-logo">下载 Logo<a class="anchor-link" aria-label="Link to this section" href="#下载-logo"><span class="icon icon-link"></span></a></h2>
+<p>下载 Logo
+<a href="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/VSCode-Thick.png">点我下载</a></p>
+<h2 id="引入图片">引入图片<a class="anchor-link" aria-label="Link to this section" href="#引入图片"><span class="icon icon-link"></span></a></h2>
+<p>创建一个文件夹 Vs_code_config，里面放入 user.css</p>
+<div class="code-block-wrapper"><div class="code-block-wrapper-toolbar-mount"></div><pre class="astro-code astro-code-themes catppuccin-latte catppuccin-mocha" style="background-color:#eff1f5;--shiki-dark-bg:#1e1e2e;color:#4c4f69;--shiki-dark:#cdd6f4; overflow-x: auto;" tabindex="0" data-language="cpp"><code><span class="line"><span style="color:#4C4F69;--shiki-dark:#CDD6F4">.editor</span><span style="color:#179299;--shiki-dark:#94E2D5">-</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">group</span><span style="color:#179299;--shiki-dark:#94E2D5">-</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">watermark </span><span style="color:#179299;--shiki-dark:#94E2D5">></span><span style="color:#4C4F69;--shiki-dark:#CDD6F4"> .letterpress</span><span style="color:#7C7F93;--shiki-dark:#9399B2">{</span></span>
+<span class="line"><span style="color:#4C4F69;--shiki-dark:#CDD6F4">  background</span><span style="color:#179299;--shiki-dark:#94E2D5">-</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">image</span><span style="color:#7C7F93;--shiki-dark:#9399B2">:</span><span style="color:#1E66F5;--shiki-light-font-style:italic;--shiki-dark:#89B4FA;--shiki-dark-font-style:italic"> url</span><span style="color:#7C7F93;--shiki-dark:#9399B2">(</span><span style="color:#40A02B;--shiki-dark:#A6E3A1">"https://raw.githubusercontent.com/Aikoyori/ProgrammingVTuberLogos/main/VSCode/VSCode-Thick.png"</span><span style="color:#7C7F93;--shiki-dark:#9399B2">)</span><span style="color:#179299;--shiki-dark:#94E2D5"> !</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">important</span><span style="color:#7C7F93;--shiki-dark:#9399B2">;</span></span>
+<span class="line"><span style="color:#4C4F69;--shiki-dark:#CDD6F4">  opacity</span><span style="color:#7C7F93;--shiki-dark:#9399B2">:</span><span style="color:#FE640B;--shiki-dark:#FAB387"> .75</span><span style="color:#7C7F93;--shiki-dark:#9399B2">;</span></span>
+<span class="line"><span style="color:#4C4F69;--shiki-dark:#CDD6F4">  aspect</span><span style="color:#179299;--shiki-dark:#94E2D5">-</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">ratio</span><span style="color:#7C7F93;--shiki-dark:#9399B2">:</span><span style="color:#FE640B;--shiki-dark:#FAB387"> 3</span><span style="color:#179299;--shiki-dark:#94E2D5">/</span><span style="color:#FE640B;--shiki-dark:#FAB387">2</span><span style="color:#179299;--shiki-dark:#94E2D5"> !</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">important</span><span style="color:#7C7F93;--shiki-dark:#9399B2">;</span></span>
+<span class="line"><span style="color:#7C7F93;--shiki-dark:#9399B2">}</span></span></code></pre></div>
+<p>但是会因为网络原因可能加载不出来。所以我们可以通过将图片转换 base64 来进行访问。
+<a href="https://tool.chinaz.com/tools/imgtobase">base64编码在线转换网站</a>
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503202202.png" style="zoom:50%;">
+然后将这些编码粘贴到 url 里面，替换掉原先的网页链接并保存
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210845.png" style="zoom:50%;"></p>
+<h3 id="引入-css">引入 css<a class="anchor-link" aria-label="Link to this section" href="#引入-css"><span class="icon icon-link"></span></a></h3>
+<p>回到用户的 settings.json
+将之前输入的改为，其中 file:/// 之后是你 user.css 存放的路径</p>
+<div class="code-block-wrapper"><div class="code-block-wrapper-toolbar-mount"></div><pre class="astro-code astro-code-themes catppuccin-latte catppuccin-mocha" style="background-color:#eff1f5;--shiki-dark-bg:#1e1e2e;color:#4c4f69;--shiki-dark:#cdd6f4; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#40A02B;--shiki-dark:#A6E3A1">"vscode_custom_css.imports"</span><span style="color:#4C4F69;--shiki-dark:#CDD6F4">: </span><span style="color:#7C7F93;--shiki-dark:#9399B2">[</span><span style="color:#40A02B;--shiki-dark:#A6E3A1">"file:///D:/VS_code_config/user.css"</span><span style="color:#7C7F93;--shiki-dark:#9399B2">]</span></span></code></pre></div>
+<h2 id="让插件生效">让插件生效<a class="anchor-link" aria-label="Link to this section" href="#让插件生效"><span class="icon icon-link"></span></a></h2>
+<p>Ctrl + Shift + P 输入 >Enable…
+<img src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/20240503210126.png" style="zoom:50%;">
+点击 Enable Custom CSS and JS
+重启 VsCode 生效</p> </div>  <script>(()=>{var v=(d,u,i)=>{let t=i.previousElementSibling;for(;t?.matches("script, style");)t=t.previousElementSibling;let n,r=!1,s=!1,o=()=>{r=!0,n?.disconnect(),document.removeEventListener("astro:before-swap",o)},p=async()=>{if(s||r)return;s=!0,n?.disconnect();let e=await d();!r&&i.isConnected&&await e(),o()},c=()=>{p().catch(e=>{o(),console.error("Content enhancement failed to load:",e)})};if(!(t instanceof HTMLElement)||!t.classList.contains("custom-content")||!("IntersectionObserver"in window)){c();return}let a=t.querySelectorAll("pre, li.quiz, .friend-links-grid[data-links], [data-audio-player], [data-video-player], .note-block:not(.no-icon), .encrypted-post[data-cipher], .encrypted-block[data-cipher], details.collapse-block");if(a.length!==0){n=new IntersectionObserver(e=>{e.some(f=>f.isIntersecting)&&c()},{rootMargin:"800px"});for(let e of a)n.observe(e);document.addEventListener("astro:before-swap",o)}},l=v;(self.Astro||(self.Astro={})).content=l;window.dispatchEvent(new Event("astro:content"));})();
+</script><astro-island uid="28HCJ8" prefix="r35" component-url="/_astro/ContentEnhancer.C8ryy7b3.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;enableCopy&quot;:[0,true],&quot;enableFullscreen&quot;:[0,true],&quot;enableQuiz&quot;:[0,true],&quot;enableEncryptedBlock&quot;:[0,true]}" ssr client="content" opts="{&quot;name&quot;:&quot;ContentEnhancer&quot;,&quot;value&quot;:true}"></astro-island>  <astro-island uid="qCYMK" prefix="r36" component-url="/_astro/EmbedHydrator.DySRK0FJ.js" component-export="EmbedHydrator" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="load" opts="{&quot;name&quot;:&quot;EmbedHydrator&quot;,&quot;value&quot;:true}"></astro-island> <script type="module" src="/_astro/CustomContent.astro_astro_type_script_index_0_lang.D9e6UXLL.js"></script> </article> <div class="colophon-seal" role="note" aria-label="落款"> <p> <span class="colophon-seal-group">执笔</span>   <span> 手写  </span>  </p> <p class="colophon-seal-date"> <time datetime="2024-05-03">2024-05-03</time> </p> </div>   </div>  <div class="tablet:grid-cols-1 grid grid-cols-2 gap-4 px-10 md:px-6">  <astro-island uid="ZGnN36" prefix="r39" component-url="/_astro/RandomPostList.C7uS46dK.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;postsPool&quot;:[1,[[0,{&quot;slug&quot;:[0,&quot;396a3f75&quot;],&quot;link&quot;:[0,&quot;396a3f75&quot;],&quot;title&quot;:[0,&quot;Study Notes | 激活函数&quot;],&quot;categoryName&quot;:[0,&quot;DeepLearning&quot;]}],[0,{&quot;slug&quot;:[0,&quot;5d39fa56&quot;],&quot;link&quot;:[0,&quot;5d39fa56&quot;],&quot;title&quot;:[0,&quot;hexo | 创建并部署 hexo 博客&quot;],&quot;categoryName&quot;:[0,&quot;hexo&quot;]}],[0,{&quot;slug&quot;:[0,&quot;625c5822&quot;],&quot;link&quot;:[0,&quot;625c5822&quot;],&quot;title&quot;:[0,&quot;Ubuntu | Redis | 安装配置与远程连接&quot;],&quot;categoryName&quot;:[0,&quot;Redis&quot;]}],[0,{&quot;slug&quot;:[0,&quot;48844841&quot;],&quot;link&quot;:[0,&quot;48844841&quot;],&quot;title&quot;:[0,&quot;Linux | 初识文件权限&quot;],&quot;categoryName&quot;:[0,&quot;Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;8ce355b9&quot;],&quot;link&quot;:[0,&quot;8ce355b9&quot;],&quot;title&quot;:[0,&quot;wsl2 | 如何使用本机 clash&quot;],&quot;categoryName&quot;:[0,&quot;wls2, Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;2070d23e&quot;],&quot;link&quot;:[0,&quot;2070d23e&quot;],&quot;title&quot;:[0,&quot;Linux | Bandit 练习&quot;],&quot;categoryName&quot;:[0,&quot;Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;ae1606a8&quot;],&quot;link&quot;:[0,&quot;ae1606a8&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 修改卡片透明度&quot;],&quot;categoryName&quot;:[0]}],[0,{&quot;slug&quot;:[0,&quot;7d893c61&quot;],&quot;link&quot;:[0,&quot;7d893c61&quot;],&quot;title&quot;:[0,&quot;Git Bash | 配置 zsh, oh-my-zsh&quot;],&quot;categoryName&quot;:[0,&quot;git bash&quot;]}],[0,{&quot;slug&quot;:[0,&quot;7526bffa&quot;],&quot;link&quot;:[0,&quot;7526bffa&quot;],&quot;title&quot;:[0,&quot;问题解决实录 | bash 中 tmux 颜色显示不全&quot;],&quot;categoryName&quot;:[0,&quot;问题解决实录&quot;]}],[0,{&quot;slug&quot;:[0,&quot;6548a155&quot;],&quot;link&quot;:[0,&quot;6548a155&quot;],&quot;title&quot;:[0,&quot;Jupyter | jupyter notebook 使用 conda 环境&quot;],&quot;categoryName&quot;:[0,&quot;Jupyter Notebook&quot;]}],[0,{&quot;slug&quot;:[0,&quot;99daa9d2&quot;],&quot;link&quot;:[0,&quot;99daa9d2&quot;],&quot;title&quot;:[0,&quot;git | 基础教程&quot;],&quot;categoryName&quot;:[0,&quot;git&quot;]}],[0,{&quot;slug&quot;:[0,&quot;5c534197&quot;],&quot;link&quot;:[0,&quot;5c534197&quot;],&quot;title&quot;:[0,&quot;Linux | Debian | Vscode 安装与配置 C 环境&quot;],&quot;categoryName&quot;:[0,&quot;Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;250d0309&quot;],&quot;link&quot;:[0,&quot;250d0309&quot;],&quot;title&quot;:[0,&quot;Linux | Debian | 更换 Gnome 至 Xfce4&quot;],&quot;categoryName&quot;:[0,&quot;Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;77c5c179&quot;],&quot;link&quot;:[0,&quot;77c5c179&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 修改指针样式&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;4560477&quot;],&quot;link&quot;:[0,&quot;4560477&quot;],&quot;title&quot;:[0,&quot;问题解决实录 | Anaconda | Anaconda Navigator 启动无反应&quot;],&quot;categoryName&quot;:[0,&quot;问题解决实录&quot;]}],[0,{&quot;slug&quot;:[0,&quot;6c4989a3&quot;],&quot;link&quot;:[0,&quot;6c4989a3&quot;],&quot;title&quot;:[0,&quot;Docker | 入门：常用命令&quot;],&quot;categoryName&quot;:[0,&quot;Docker&quot;]}]]],&quot;count&quot;:[0,5],&quot;locale&quot;:[0,&quot;zh&quot;]}" ssr client="visible" opts="{&quot;name&quot;:&quot;RandomPostList&quot;,&quot;value&quot;:true}" await-children><div class="flex flex-col gap-4"><h2 class="font-semibold text-2xl text-foreground/80">随机文章</h2><div class="flex flex-col gap-2"></div></div><!--astro:end--></astro-island> <astro-island uid="1SIWNn" prefix="r40" component-url="/_astro/RelatedPostList.BO7ktP5L.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;posts&quot;:[1,[]],&quot;fallbackPool&quot;:[1,[[0,{&quot;slug&quot;:[0,&quot;ff8ad698&quot;],&quot;link&quot;:[0,&quot;ff8ad698&quot;],&quot;title&quot;:[0,&quot;Docker | 入门：原理探究&quot;],&quot;categoryName&quot;:[0,&quot;Docker&quot;]}],[0,{&quot;slug&quot;:[0,&quot;b5141e1c&quot;],&quot;link&quot;:[0,&quot;b5141e1c&quot;],&quot;title&quot;:[0,&quot;Linux | 安装并配置 Ubuntu 22.04 LTS&quot;],&quot;categoryName&quot;:[0,&quot;Linux&quot;]}],[0,{&quot;slug&quot;:[0,&quot;f4ee2029&quot;],&quot;link&quot;:[0,&quot;f4ee2029&quot;],&quot;title&quot;:[0,&quot;VMware | 虚拟机开启摄像头&quot;],&quot;categoryName&quot;:[0,&quot;虚拟机&quot;]}],[0,{&quot;slug&quot;:[0,&quot;5dd3bd60&quot;],&quot;link&quot;:[0,&quot;5dd3bd60&quot;],&quot;title&quot;:[0,&quot;OpenCV | 入门 | 基本操作&quot;],&quot;categoryName&quot;:[0,&quot;OpenCV&quot;]}],[0,{&quot;slug&quot;:[0,&quot;184dbe6a&quot;],&quot;link&quot;:[0,&quot;184dbe6a&quot;],&quot;title&quot;:[0,&quot;VsCode | 修改首页启动页 Logo&quot;],&quot;categoryName&quot;:[0,&quot;VsCode&quot;]}],[0,{&quot;slug&quot;:[0,&quot;3345e4e9&quot;],&quot;link&quot;:[0,&quot;3345e4e9&quot;],&quot;title&quot;:[0,&quot;Docker | 入门:安装与配置&quot;],&quot;categoryName&quot;:[0,&quot;Docker&quot;]}],[0,{&quot;slug&quot;:[0,&quot;60917e5c&quot;],&quot;link&quot;:[0,&quot;60917e5c&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 添加 Valine 评论系统&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;f849bb21&quot;],&quot;link&quot;:[0,&quot;f849bb21&quot;],&quot;title&quot;:[0,&quot;问题解决实录 | Python | Failed building wheel for matplotlib&quot;],&quot;categoryName&quot;:[0,&quot;问题解决实录&quot;]}],[0,{&quot;slug&quot;:[0,&quot;639f0c9&quot;],&quot;link&quot;:[0,&quot;639f0c9&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 修改首页卡片样式&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;cec4690b&quot;],&quot;link&quot;:[0,&quot;cec4690b&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 修改首页文章数量&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;c0d75012&quot;],&quot;link&quot;:[0,&quot;c0d75012&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 添加aplayer音乐播放器&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;f6ba7c15&quot;],&quot;link&quot;:[0,&quot;f6ba7c15&quot;],&quot;title&quot;:[0,&quot;NJU-ics | PA0:环境的配置&quot;],&quot;categoryName&quot;:[0,&quot;NJU-PA&quot;]}],[0,{&quot;slug&quot;:[0,&quot;e03cfb73&quot;],&quot;link&quot;:[0,&quot;e03cfb73&quot;],&quot;title&quot;:[0,&quot;hexo魔改 | 添加旋转小风车&quot;],&quot;categoryName&quot;:[0,&quot;hexo魔改系列&quot;]}],[0,{&quot;slug&quot;:[0,&quot;2b409a66&quot;],&quot;link&quot;:[0,&quot;2b409a66&quot;],&quot;title&quot;:[0,&quot;CS61B-sp21 | Project0:2048&quot;],&quot;categoryName&quot;:[0,&quot;cs61B&quot;]}],[0,{&quot;slug&quot;:[0,&quot;aa87ba6f&quot;],&quot;link&quot;:[0,&quot;aa87ba6f&quot;],&quot;title&quot;:[0,&quot;Github | 解决ssh Connection refused&quot;],&quot;categoryName&quot;:[0,&quot;技术&quot;]}],[0,{&quot;slug&quot;:[0,&quot;790c8b8&quot;],&quot;link&quot;:[0,&quot;790c8b8&quot;],&quot;title&quot;:[0,&quot;Github | 配置SSH&quot;],&quot;categoryName&quot;:[0,&quot;技术&quot;]}],[0,{&quot;slug&quot;:[0,&quot;e4aae5e6&quot;],&quot;link&quot;:[0,&quot;e4aae5e6&quot;],&quot;title&quot;:[0,&quot;科普 | base64编码&quot;],&quot;categoryName&quot;:[0,&quot;科普&quot;]}]]],&quot;fallbackCount&quot;:[0,5],&quot;startIndex&quot;:[0,6],&quot;locale&quot;:[0,&quot;zh&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;RelatedPostList&quot;,&quot;value&quot;:true}"></astro-island>  </div> <footer class="mt-auto pb-6" data-astro-cid-oenwriqq> <div class="mx-auto flex flex-col items-center gap-3 px-6 md:pb-10 md:px-3 max-w-7xl" data-astro-cid-oenwriqq> <!-- Announcements Entry --> <astro-island uid="Z1MrLAA" prefix="r41" component-url="/_astro/FooterAnnouncementEntry.CpXgaBNu.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;data-astro-cid-oenwriqq&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;FooterAnnouncementEntry&quot;,&quot;value&quot;:true}"></astro-island> <!-- Site Stats --> <div class="text-muted-foreground flex flex-wrap items-center justify-center gap-6 text-sm md:gap-4" data-astro-cid-oenwriqq> <button class="flex items-center gap-2 opacity-75 transition-opacity duration-300 hover:opacity-100" title="站点总字数" data-astro-cid-oenwriqq> <svg width="1em" height="1em" class="h-4 w-4" data-astro-cid-oenwriqq="true" data-icon="ri:file-text-line">   <symbol id="ai:ri:file-text-line" viewBox="0 0 24 24"><path fill="currentColor" d="M21 8v12.993A1 1 0 0 1 20.007 22H3.993A.993.993 0 0 1 3 21.008V2.992C3 2.455 3.449 2 4.002 2h10.995zm-2 1h-5V4H5v16h14zM8 7h3v2H8zm0 4h8v2H8zm0 4h8v2H8z"/></symbol><use href="#ai:ri:file-text-line"></use>  </svg> <span class="font-medium" data-astro-cid-oenwriqq>18k</span> <span class="text-xs" data-astro-cid-oenwriqq>字</span> </button> <div class="bg-muted-foreground/30 h-4 w-px" data-astro-cid-oenwriqq></div> <button class="flex items-center gap-2 opacity-75 transition-opacity duration-300 hover:opacity-100" title="站点阅读时长" data-astro-cid-oenwriqq> <svg width="1em" height="1em" class="h-4 w-4" data-astro-cid-oenwriqq="true" data-icon="ri:time-line">   <symbol id="ai:ri:time-line" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m1-8h4v2h-6V7h2z"/></symbol><use href="#ai:ri:time-line"></use>  </svg> <span class="font-medium" data-astro-cid-oenwriqq>1:50</span> </button> <div class="bg-muted-foreground/30 h-4 w-px" data-astro-cid-oenwriqq></div> <button class="flex items-center gap-2 opacity-75 transition-opacity duration-300 hover:opacity-100" title="文章总数" data-astro-cid-oenwriqq> <svg width="1em" height="1em" class="h-4 w-4" data-astro-cid-oenwriqq="true" data-icon="ri:article-line">   <symbol id="ai:ri:article-line" viewBox="0 0 24 24"><path fill="currentColor" d="M20 22H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1m-1-2V4H5v16zM7 6h4v4H7zm0 6h10v2H7zm0 4h10v2H7zm6-9h4v2h-4z"/></symbol><use href="#ai:ri:article-line"></use>  </svg> <span class="font-medium" data-astro-cid-oenwriqq>33</span> <span class="text-xs" data-astro-cid-oenwriqq>篇</span> </button>  </div> <!-- Copyright --> <div class="text-muted-foreground flex items-center gap-0.5 text-sm" data-astro-cid-oenwriqq> <span class="opacity-75" data-astro-cid-oenwriqq>©</span> <span class="font-medium opacity-75" data-astro-cid-oenwriqq>2024</span>  <span class="opacity-50" data-astro-cid-oenwriqq>-</span> <span class="font-medium opacity-75" itemprop="copyrightYear" data-astro-cid-oenwriqq> 2026 </span>  <svg class="mx-1 size-5 animate-spin text-[#FFC0CB] duration-10000" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><g><path fill="currentColor" d="M330.555,101.873c0-34.164-13.767-65.108-36.047-87.622c-2.432-2.465-9.63-4.349-14.212,3.466
+		c-4.589,7.808-17.205,27.431-17.205,27.431c-1.534,2.438-4.219,3.918-7.089,3.918c-2.883,0-5.555-1.48-7.089-3.918
+		c0,0-12.623-19.623-17.205-27.431c-4.582-7.815-11.781-5.931-14.219-3.466c-22.274,22.514-36.04,53.458-36.04,87.622
+		c0,51.02,30.663,94.847,74.553,114.142C299.892,196.72,330.555,152.892,330.555,101.873z"></path><path fill="currentColor" d="M204.51,253.425c-4.78-47.705-36.998-90.409-85.518-106.176c-32.492-10.554-66.177-7.027-94.47,7.205
+		c-3.096,1.555-7.117,7.822-1.096,14.589c6.007,6.774,20.766,24.842,20.766,24.842c1.849,2.212,2.432,5.22,1.542,7.952
+		c-0.891,2.74-3.13,4.829-5.918,5.528c0,0-22.562,5.945-31.404,7.89c-8.849,1.945-9.281,9.37-7.692,12.445
+		c14.527,28.144,39.698,50.801,72.197,61.362C121.436,304.828,172.6,289.212,204.51,253.425z"></path><path fill="currentColor" d="M96.772,362.484c-20.082,27.643-27.136,60.766-22.342,92.074c0.527,3.424,5.233,9.178,13.527,5.554
+		c8.308-3.63,30.054-12.088,30.054-12.088c2.672-1.062,5.698-0.692,8.041,1c2.329,1.692,3.623,4.466,3.418,7.335
+		c0,0-1.308,23.294-2.199,32.315c-0.883,9.006,6.048,11.712,9.466,11.15c31.252-5.116,60.581-22.054,80.662-49.704
+		c29.993-41.266,30.944-94.758,6.781-136.155C177.332,303.773,126.758,321.204,96.772,362.484z"></path><path fill="currentColor" d="M287.824,313.964c-24.165,41.397-23.212,94.888,6.78,136.155c20.082,27.65,49.41,44.588,80.663,49.704
+		c3.418,0.562,10.349-2.144,9.466-11.15c-0.89-9.021-2.205-32.315-2.205-32.315c-0.198-2.869,1.102-5.643,3.431-7.335
+		c2.322-1.692,5.363-2.062,8.034-1c0,0,21.746,8.458,30.047,12.088c8.294,3.623,13.007-2.13,13.534-5.554
+		c4.787-31.308-2.254-64.43-22.342-92.074C385.246,321.204,334.672,303.766,287.824,313.964z"></path><path fill="currentColor" d="M503.6,215.254c-8.849-1.945-31.41-7.89-31.41-7.89c-2.795-0.706-5.027-2.788-5.918-5.528
+		c-0.89-2.732-0.308-5.74,1.534-7.952c0,0,14.76-18.068,20.78-24.842c6.014-6.766,1.993-13.034-1.096-14.589
+		c-28.301-14.232-61.978-17.76-94.485-7.205c-48.519,15.767-80.731,58.472-85.512,106.176
+		c31.91,35.787,83.067,51.403,131.593,35.636c32.492-10.561,57.67-33.218,72.191-61.362
+		C512.867,224.624,512.449,217.199,503.6,215.254z"></path></g></svg> <span class="author font-medium opacity-75" itemprop="copyrightHolder" data-astro-cid-oenwriqq> Birdy @Birdy </span> </div> <!-- ICP Filing -->  <!-- Powered By --> <div class="text-muted-foreground/80 flex items-center gap-2 text-xs" data-astro-cid-oenwriqq> <span class="opacity-75" data-astro-cid-oenwriqq>Powered by theme</span> <a href="https://github.com/cosZone/astro-koharu" target="_blank" class="footer-link font-medium transition-all duration-300" data-astro-cid-oenwriqq>
+astro-koharu
+</a> <span class="opacity-50" data-astro-cid-oenwriqq>·</span> <span class="opacity-75" data-astro-cid-oenwriqq>Inspired by</span> <a href="https://github.com/amehime/hexo-theme-shoka" target="_blank" class="footer-link font-medium transition-all duration-300" data-astro-cid-oenwriqq>
+Shoka
+</a> </div> </div> </footer> </div> </div> </div>   </main>  <astro-island uid="TWS5R" component-url="/_astro/FloatingGroup.CPxBdqRF.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="only" opts="{&quot;name&quot;:&quot;FloatingGroup&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> <astro-island uid="Z17sJHE" prefix="r17" component-url="/_astro/SettingsPanel.BeJ1HA5H.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;SettingsPanel&quot;,&quot;value&quot;:true}"></astro-island> <div id="drawer-overlay" class="drawer-overlay" role="presentation" aria-hidden="true"></div> <div id="mobile-drawer" class="drawer-sheet tablet:flex hidden" role="dialog" aria-label="导航菜单" aria-modal="true" data-state="closed" tabindex="-1">  <div class="drawer-head"> <button id="close-drawer" type="button" aria-label="关闭菜单" class="drawer-close text-shoka"> <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"> <line x1="5.64" y1="5.64" x2="18.36" y2="18.36"></line> <line x1="18.36" y1="5.64" x2="5.64" y2="18.36"></line> </svg> </button>  </div> <div data-astro-transition-scope="astro-bddlvhab-4" class="drawer-sider flex min-h-0 flex-1 flex-col px-3" data-astro-cid-lo6vnqzn> <div data-sider-segmented class="shrink-0 pt-2 pb-4" data-astro-cid-lo6vnqzn> <astro-island uid="1UUEK8" component-url="/_astro/HomeSiderSegmented.DR41W68Q.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;className&quot;:[0,&quot;flex w-full justify-between text-sm/6&quot;],&quot;itemClass&quot;:[0,&quot;grow&quot;],&quot;defaultValue&quot;:[0,&quot;directory&quot;],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="only" opts="{&quot;name&quot;:&quot;HomeSiderSegmented&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> </div> <sider-content class="flex-1 overflow-x-hidden overflow-y-auto overscroll-contain" data-type="post" data-default-type="directory" data-astro-cid-lo6vnqzn="true"> <div slot="info" class="sider-slot" data-slot-type="info" data-astro-cid-lo6vnqzn> <div class="home-info" data-variant="drawer" data-home-info-container> <div class="home-profile" data-home-profile> <div class="home-identity"> <div class="home-avatar" data-greet-morning="早上好呀" data-greet-afternoon="下午好呀" data-greet-evening="晚上好呀" data-greet-night="夜深了，早点休息"> <img sizes="128px" width="128" height="128" loading="lazy" decoding="async" src="https://typora-birdy.oss-cn-guangzhou.aliyuncs.com/2.jpg" alt="Birdy avatar">  <span class="home-greeting" aria-hidden="true"></span> </div> <div class="home-identity-text"> <p class="home-name">Birdy</p> <p class="home-description" title="一名什么都不会的蒟蒻">一名什么都不会的蒟蒻</p> <!-- TODO: use CSS squircle corner-shape replace the rounded-xl border-radius with a squircle corner-shape (https://www.squircle.style/) --> <div class="home-social flex flex-wrap gap-1" style="--social-columns: 2" data-astro-cid-qizw26vg> <div data-astro-cid-qizw26vg> <a class="social-link flex-center group relative isolate size-9 overflow-hidden rounded-xl transition-colors duration-300" style="--link-color: #191717" data-platform="github" href="https://github.com/zhangbird050801" title="Github" data-tooltip-interactive="false" data-tooltip-placement="top" aria-label="Github" target="_blank" data-astro-cid-qizw26vg> <svg width="1em" height="1em" viewBox="0 0 24 24" class="inline-block size-5" data-astro-cid-qizw26vg="true" data-icon="ri:github-fill">   <use href="#ai:ri:github-fill"></use>  </svg> <span class="absolute inset-0 -z-10 -translate-x-full translate-y-full rounded-xl transition-transform duration-300 group-hover:translate-x-0 group-hover:translate-y-0" data-astro-cid-qizw26vg></span> </a> </div><div data-astro-cid-qizw26vg> <a class="social-link flex-center group relative isolate size-9 overflow-hidden rounded-xl transition-colors duration-300" style="--link-color: #ff6600" data-platform="rss" href="/rss.xml" title="Rss" data-tooltip-interactive="false" data-tooltip-placement="top" aria-label="Rss" target="_blank" data-astro-cid-qizw26vg> <svg width="1em" height="1em" viewBox="0 0 24 24" class="inline-block size-5" data-astro-cid-qizw26vg="true" data-icon="ri:rss-line">   <use href="#ai:ri:rss-line"></use>  </svg> <span class="absolute inset-0 -z-10 -translate-x-full translate-y-full rounded-xl transition-transform duration-300 group-hover:translate-x-0 group-hover:translate-y-0" data-astro-cid-qizw26vg></span> </a> </div> </div> </div> </div> <div class="home-stats"> <a href="/" class="home-stat"> <span class="home-stat-count">33</span> <span class="home-stat-label">文章</span> </a><a href="/categories" class="home-stat"> <span class="home-stat-count">18</span> <span class="home-stat-label">分类</span> </a><a href="/tags" class="home-stat"> <span class="home-stat-count">45</span> <span class="home-stat-label">标签</span> </a> </div> </div> <nav class="home-nav" data-home-nav aria-label="导航菜单"> <a href="/" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:home-heart-fill">   <use href="#ai:ri:home-heart-fill"></use>  </svg> <span class="home-nav-label">首页</span> </a><div class="home-nav-group" data-collapsible> <button class="home-nav-row" data-collapse-trigger aria-expanded="false" aria-label="文章菜单" type="button"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:quill-pen-ai-fill">   <use href="#ai:ri:quill-pen-ai-fill"></use>  </svg> <span class="home-nav-label">文章</span> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-chevron" data-icon="ri:arrow-down-s-line">   <use href="#ai:ri:arrow-down-s-line"></use>  </svg> </button> <div class="home-nav-collapse"> <div class="home-nav-children"> <a href="/categories" class="home-nav-child"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:grid-fill">   <use href="#ai:ri:grid-fill"></use>  </svg> <span class="home-nav-label">分类</span> </a><a href="/tags" class="home-nav-child"> <svg width="1em" height="1em" viewBox="0 0 512 512" class="home-nav-icon" data-icon="fa6-solid:tags">   <use href="#ai:fa6-solid:tags"></use>  </svg> <span class="home-nav-label">标签</span> </a><a href="/archives" class="home-nav-child"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:archive-2-fill">   <use href="#ai:ri:archive-2-fill"></use>  </svg> <span class="home-nav-label">归档</span> </a> </div> </div> </div><a href="/friends" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:links-line">   <use href="#ai:ri:links-line"></use>  </svg> <span class="home-nav-label">友链</span> </a><a href="/about" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 512 512" class="home-nav-icon" data-icon="fa6-regular:circle-user">   <use href="#ai:fa6-regular:circle-user"></use>  </svg> <span class="home-nav-label">关于</span> </a><a href="/books" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:book-line">   <use href="#ai:ri:book-line"></use>  </svg> <span class="home-nav-label">藏书阁</span> </a><a href="/essay" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:quill-pen-line">   <use href="#ai:ri:quill-pen-line"></use>  </svg> <span class="home-nav-label">个人随想录</span> </a><a href="/bangumi" class="home-nav-row"> <svg width="1em" height="1em" viewBox="0 0 24 24" class="home-nav-icon" data-icon="ri:bilibili-fill">   <use href="#ai:ri:bilibili-fill"></use>  </svg> <span class="home-nav-label">追番</span> </a> </nav> </div>  </div> <div slot="directory" class="sider-slot overflow-hidden h-full" data-slot-type="directory" data-astro-cid-lo6vnqzn> <astro-island uid="1YWgHB" prefix="r33" component-url="/_astro/index.CVZKFCzQ.js" component-export="TableOfContents" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;isDrawer&quot;:[0,true],&quot;enableNumbering&quot;:[0,true],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="visible" opts="{&quot;name&quot;:&quot;TableOfContents&quot;,&quot;value&quot;:true}" await-children><div class="min-h-24" aria-hidden="true"></div><!--astro:end--></astro-island> </div> <div slot="series" class="sider-slot" data-slot-type="series" data-astro-cid-lo6vnqzn> <astro-island uid="1mTvjI" prefix="r34" component-url="/_astro/SeriesPostList.DX45mQzp.js" component-export="SeriesPostList" renderer-url="/_astro/client.DvyNVJmI.js" props="{&quot;posts&quot;:[1,[[0,{&quot;slug&quot;:[0,&quot;184dbe6a&quot;],&quot;link&quot;:[0,&quot;184dbe6a&quot;],&quot;title&quot;:[0,&quot;VsCode | 修改首页启动页 Logo&quot;]}]]],&quot;currentPostSlug&quot;:[0,&quot;184dbe6a&quot;],&quot;locale&quot;:[0,&quot;zh&quot;],&quot;data-astro-cid-lo6vnqzn&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SeriesPostList&quot;,&quot;value&quot;:true}" await-children><div class="series-thread" data-series-list="true"><a href="/post/184dbe6a" class="series-thread-item" aria-current="page"><span class="series-thread-bead" aria-hidden="true"></span><span class="series-thread-title">VsCode | 修改首页启动页 Logo</span></a></div><!--astro:end--></astro-island> </div> </sider-content> <!-- 内联脚本：在 DOM 解析后立即隐藏不需要的内容，避免闪烁（桌面与抽屉各一份，只处理自己所在的侧栏） --> <script data-astro-rerun>
+    (function () {
+      const container = document.currentScript?.parentElement?.querySelector('sider-content');
+      if (!container) return;
+
+      const defaultType = container.getAttribute('data-default-type') || 'info';
+      const slots = container.querySelectorAll('.sider-slot');
+
+      slots.forEach((slot) => {
+        const slotType = slot.getAttribute('data-slot-type');
+        if (slotType !== defaultType) {
+          slot.classList.add('hidden');
+        }
+      });
+    })();
+  </script>  </div>  </div> <script type="module" src="/_astro/MobileDrawer.astro_astro_type_script_index_0_lang.BR5djyTd.js"></script> <astro-island uid="1y4qW3" prefix="r18" component-url="/_astro/SearchDialog.W42PcqMD.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;SearchDialog&quot;,&quot;value&quot;:true}"></astro-island> <link id="pagefind-search-styles" rel="stylesheet" data-href="/pagefind/pagefind-component-ui.css" disabled> <!-- Search Component - will be portal'd into dialog --> <div id="search-component-portal" data-bundle-path="/pagefind/" data-loading="加载中..." data-load-error="搜索加载失败，请刷新页面重试。" data-astro-cid-sh5tgklq> <div id="search-for-dialog" data-astro-cid-sh5tgklq> <output data-search-loading class="block px-4 py-5 text-muted-foreground text-sm" data-astro-cid-sh5tgklq>加载中...</output> <pagefind-config lang="zh-CN" bundle-path="/pagefind/" data-astro-cid-sh5tgklq="true"></pagefind-config> <pagefind-searchbox class="pagefind-search" placeholder="请输入关键词搜索" hide-shortcut="true" show-keyboard-hints="false" data-astro-cid-sh5tgklq="true"></pagefind-searchbox> </div> </div> <script type="module" src="/_astro/SearchPortal.astro_astro_type_script_index_0_lang.Bc07eMyQ.js"></script> <div data-article-viewers><astro-island uid="1unQaU" prefix="r19" component-url="/_astro/ArticleViewers.BxuhduX-.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;ArticleViewers&quot;,&quot;value&quot;:true}"></astro-island></div> <astro-island uid="ZlnknW" prefix="r20" component-url="/_astro/sonner.B0nBAQEJ.js" component-export="Toaster" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="idle" opts="{&quot;name&quot;:&quot;Toaster&quot;,&quot;value&quot;:true}" await-children><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><!--astro:end--></astro-island> <!-- React components for Toast and Popup --> <astro-island uid="2icRia" prefix="r37" component-url="/_astro/AnnouncementToaster.CLdut1Tb.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="load" opts="{&quot;name&quot;:&quot;AnnouncementToaster&quot;,&quot;value&quot;:true}"></astro-island> <script>(()=>{var p=(l,i,e)=>{let s=`koharu:${i.value}-open`,u=`koharu:${i.value}-ready`,n=!1,t=!1,o=0,r=()=>{n=!0,window.removeEventListener(s,d),e.removeEventListener("astro:unmount",r),e.removeEventListener("astro:hydrate",r),e.removeEventListener("astro:hydration-error",c)},c=()=>{t=!1,o+=1},f=async()=>{if(t||n||!e.isConnected)return;t=!0;let m=++o;try{let a=await l();!n&&e.isConnected&&m===o&&await a()}catch(a){t=!1,console.error("Panel failed to load:",a)}};function d(){f()}window.addEventListener(s,d),e.addEventListener("astro:unmount",r),e.addEventListener("astro:hydrate",r),e.addEventListener("astro:hydration-error",c),window.dispatchEvent(new Event(u))},v=p;(self.Astro||(self.Astro={})).panel=v;window.dispatchEvent(new Event("astro:panel"));})();
+</script><astro-island uid="1lam2X" prefix="r38" component-url="/_astro/AnnouncementListPopup.DmvBLWQA.js" component-export="default" renderer-url="/_astro/client.DvyNVJmI.js" props="{}" ssr client="panel" opts="{&quot;name&quot;:&quot;AnnouncementListPopup&quot;,&quot;value&quot;:&quot;announcement&quot;}"></astro-island> <script type="module" src="/_astro/AnnouncementProvider.astro_astro_type_script_index_0_lang.BbqT4N6R.js"></script> <script type="module">var e,t;function n(){return window.__CPEmbed?Promise.resolve():e||(e=new Promise((t,n)=>{let r=document.createElement(`script`);r.src=`https://cpwebassets.codepen.io/assets/embed/ei.js`,r.async=!0,r.onload=()=>{t()},r.onerror=()=>{e=void 0,r.remove(),n(Error(`CodePen embed script could not be loaded`))},document.head.appendChild(r)}),e)}async function r(e){t?.unobserve(e),e.setAttribute(`data-codepen-ready`,`true`);try{await n(),e.isConnected&&window.__CPEmbed?.(`[data-codepen-ready="true"]`)}catch(e){console.error(`[CodePen Embed] Failed to load CodePen embed script:`,e)}}function i(){t?.disconnect(),t=void 0}function a(){i();let e=document.querySelectorAll(`.codepen, .codepen-later`);for(let t of e)t.classList.remove(`codepen`),t.classList.add(`codepen-later`);if(!(`IntersectionObserver`in window)){for(let t of e)r(t);return}t=new IntersectionObserver(e=>{for(let t of e)t.isIntersecting&&r(t.target)},{rootMargin:`800px`});for(let n of e)t.observe(n)}document.readyState!==`loading`&&a(),document.addEventListener(`astro:page-load`,a),document.addEventListener(`astro:before-swap`,i);</script> </div> <script type="module" src="/_astro/AppShell.astro_astro_type_script_index_0_lang.R0vBLcVX.js"></script> </body> </html>

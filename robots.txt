@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://birdyweb.top/sitemap-index.xml
