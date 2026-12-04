@@ -1,1 +1,0 @@
-import{a as e}from"./announcement.C_gr7MrY.js";function t(){e()}document.readyState!==`loading`&&t(),document.addEventListener(`astro:page-load`,t);
