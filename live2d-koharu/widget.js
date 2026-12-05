@@ -58,7 +58,7 @@
           const next = createWidget({
             model: { path: `${base}${character}/runtime/${character}.model3.json`, volume: 0, tips: false },
             position: 'bottom-right',
-            size: { width: 176, height: 204 },
+            size: { width: 216, height: 250 },
             transitionType: 'fade',
             transitionDuration: 120,
             menus: { items: [], style: { display: 'none' } },
