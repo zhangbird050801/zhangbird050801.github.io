@@ -39,7 +39,7 @@
                             <div class="profile-info">
                                 <h1 class="site-title">Birdy の 小窝</h1>
                                 <p class="site-subtitle"></p>
-                                <p class="site-bio">一名什么都不会的蒟蒻</p>
+                                <p class="site-bio">I am Birdy.</p>
 
                                 <div class="social-links">
                                                     <a href="https://github.com/zhangbird050801" target="_blank" class="social-btn github" title="Github">

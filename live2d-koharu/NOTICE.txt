@@ -1,0 +1,10 @@
+Koharu & Haruto are Live2D Inc. original sample characters.
+This content uses sample data owned and copyrighted by Live2D Inc.
+
+Official sample: https://www.live2d.com/en/learn/sample/koharu-haruto/
+Sample data terms: https://www.live2d.com/en/learn/sample/model-terms/
+Free Material License: https://www.live2d.com/eula/live2d-free-material-license-agreement_en.html
+
+l2d-widget v0.1.1: https://www.npmjs.com/package/l2d-widget/v/0.1.1 (MIT)
+The original bundle includes l2d and its Cubism runtime. The original notices are preserved.
+https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_en.html
