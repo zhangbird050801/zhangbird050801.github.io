@@ -23,7 +23,7 @@
     "ali-oss": "^6.23.0",
     "cheerio": "^1.0.0-rc.12",
     "gulp-clean-css": "^4.3.0",
-    "hexo": "^7.0.0",
+    "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
     "hexo-butterfly-artitalk": "^1.0.4",
     "hexo-butterfly-categories-card": "^1.0.0",
